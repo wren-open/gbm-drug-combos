@@ -1,0 +1,14 @@
+{
+  "data/drug_library.json": "99bc4202a4da1f0a3d426613dced1b65cde2114aba56a6fce915f5165b99891f",
+  "data/final_top5_combos.json": "9a0fe7ddc43da3a5bb2612311209ea49dab31d8f36ea268e8f660985fb85bd6f",
+  "data/final_verification_table.csv": "e7c149cd5c92d9d30b24d57ed3f425843a3cd7cafa8c3459c07ab0e3aae3f2aa",
+  "data/protocol_manifest.json": "ddb30ed00773425be3ac836ebdb4cd43ce0ba91dad4f9aa12efe7c7762e7dbfa",
+  "data/protocol_manifest.sha256": "8614505ee86899aaeaa9b75d60b8218d75ad93625e11771f4d6ef34a6c086ab3",
+  "data/sciplex4_gbm_benchmark_results.json": "27b7b23ee96c8d94232e71ed4e21ccdcb92775c40e8017641008d2b84024827a",
+  "data/stage2_screen_summary.json": "1fdc4c47c04bd3d23013e14a21034fd2b01a6fd3ab8b9d0bd353d751550028e7",
+  "data/top5_pathway_details.json": "77c6e846108c1fe5de4c471d8a2555a28bd710c995b5b14e2acf6d0a5b7ede6c",
+  "data/wren_full_screen_predictions.csv": "5671ee66f7165f803d7c91efbe11f26ae67a172492426b6bb1a00c876e51cf36",
+  "index.html": "39eac9571b019643f946cf36536affa1b8b7621ec0780043f15999fdab69bd36",
+  "LICENSE": "119577dfb9a32e857e43278120250841a981f2fd9e36d6496538ae19fe31ccab",
+  "README.md": "48cfa1238ab98b6e3625824858f9116e3c5c28286e36e7a6f9acf190a0004bc4"
+}

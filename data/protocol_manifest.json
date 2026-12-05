@@ -1,0 +1,134 @@
+{
+  "project": "CellGemma + WREN-v2.1 Resistant Human Glioblastoma Generic Drug Combo Discovery",
+  "baseline_dataset": {
+    "geo_series": "GSE253648",
+    "geo_sample": "GSM8024543",
+    "description": "BT935 patient-derived human GBM cells, 7d TMZRT treatment (Resistant)",
+    "organism": "Homo sapiens",
+    "decoder": "tahoe",
+    "target_sum": 1543.0,
+    "n_pseudobulks_total": 9,
+    "prompt_pb_indices": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+    ],
+    "qc_stats": {
+      "raw_cells": 12389,
+      "qc_cells": 11327,
+      "raw_features": 36601,
+      "matched_tahoe_genes": 19138,
+      "expressed_tahoe_genes": 17393
+    }
+  },
+  "library": {
+    "n_generics": 80,
+    "n_benchmarks": 1,
+    "total_single_tasks": 81,
+    "concentration_uM": 5.0
+  },
+  "gene_sets": {
+    "prolif_down": [
+      "MKI67",
+      "TOP2A",
+      "CDK1",
+      "CCNB1",
+      "CCNB2",
+      "CCNA2",
+      "BIRC5",
+      "AURKA",
+      "AURKB",
+      "BUB1",
+      "BUB1B",
+      "PLK1",
+      "PCNA",
+      "MCM2",
+      "MCM4",
+      "MCM6",
+      "TYMS",
+      "RRM2",
+      "CENPF",
+      "UBE2C"
+    ],
+    "resist_stem_down": [
+      "MGMT",
+      "SOX2",
+      "OLIG2",
+      "NES",
+      "PROM1",
+      "MYC",
+      "EGFR",
+      "PDGFRA",
+      "CDK4",
+      "MDM2",
+      "BCL2",
+      "BCL2L1",
+      "MCL1",
+      "XIAP",
+      "STAT3",
+      "NFKB1",
+      "CD44",
+      "VIM",
+      "HIF1A",
+      "VEGFA"
+    ],
+    "death_arrest_up": [
+      "CDKN1A",
+      "GADD45A",
+      "GADD45B",
+      "BBC3",
+      "PMAIP1",
+      "BAX",
+      "BAK1",
+      "BID",
+      "CASP3",
+      "CASP7",
+      "TNFRSF10B",
+      "FAS",
+      "DDIT3",
+      "ATF3",
+      "ATF4",
+      "CHAC1",
+      "TRIB3",
+      "SESN2",
+      "TP53I3",
+      "BTG2"
+    ]
+  },
+  "scoring_formulas": {
+    "KillScore": "(-mean(delta[prolif_down]) - mean(delta[resist_stem_down]) + mean(delta[death_arrest_up])) / 3.0",
+    "Excess": "KillScore(delta_AB) - max(KillScore(delta_A), KillScore(delta_B))",
+    "DualConsensusScore": "0.5 * z(KillScore_WREN) + 0.5 * z(KillScore_CG) + 0.5 * z(Excess_WREN) + 0.5 * z(Excess_CG)"
+  },
+  "safety_exclusions": {
+    "exclude_benchmark_control": true,
+    "exclude_same_mechanism_class": true,
+    "exclude_maoi_plus_serotonergic": true,
+    "exclude_dual_high_qt_risk": true,
+    "require_bbb_for_final_top5": [
+      "high",
+      "moderate"
+    ]
+  },
+  "stage_budgets": {
+    "stage1_singles": 81,
+    "active_gene_count": 2500,
+    "stage2_wren_pilot_budget": 28,
+    "stage2_design_strategy": "auto",
+    "stage3_wren_top_n": 25,
+    "stage3_random_ctrl_n": 10,
+    "stage3_random_seed": 2026,
+    "final_top_k": 5,
+    "max_pairs_per_drug_top25": 4,
+    "max_pairs_per_drug_top5": 2
+  },
+  "final_consensus_eligibility": {
+    "wren_excess_gt": 0.0,
+    "cg_excess_gt": 0.0,
+    "wren_kill_gt_tmz": true,
+    "cg_kill_gt_tmz": true
+  }
+}

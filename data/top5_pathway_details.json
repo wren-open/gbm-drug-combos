@@ -1,0 +1,412 @@
+[
+  {
+    "final_rank": 1,
+    "pair": "Doxycycline+Fluconazole",
+    "drug_a_name": "Doxycycline",
+    "drug_b_name": "Fluconazole",
+    "subscores_cg": {
+      "combo_prolif_delta": 0.0011955386027693749,
+      "combo_resist_delta": 0.0002930586924776435,
+      "combo_death_delta": 0.013704436300031375,
+      "best_single_prolif_min": 0.004959738068282604,
+      "best_single_resist_min": -0.002135716215707362,
+      "best_single_death_max": 0.00979392549925251
+    },
+    "top_scoring_down_genes": [
+      {
+        "gene": "VIM",
+        "delta": -0.0413663387298584
+      },
+      {
+        "gene": "EGFR",
+        "delta": -0.03902006149291992
+      },
+      {
+        "gene": "MCM4",
+        "delta": -0.019395485520362854
+      },
+      {
+        "gene": "AURKA",
+        "delta": -0.018327251076698303
+      }
+    ],
+    "top_scoring_up_genes": [
+      {
+        "gene": "ATF3",
+        "delta": 0.08789975941181183
+      },
+      {
+        "gene": "GADD45B",
+        "delta": 0.08207011967897415
+      },
+      {
+        "gene": "TP53I3",
+        "delta": 0.04605044797062874
+      },
+      {
+        "gene": "GADD45A",
+        "delta": 0.02086670696735382
+      }
+    ],
+    "top_nonadditive_genes": [
+      {
+        "gene": "MT-CO3",
+        "combo_delta": -0.32422685623168945,
+        "add_delta": -0.659639835357666,
+        "gi": 0.33541297912597656
+      },
+      {
+        "gene": "MT-ATP6",
+        "combo_delta": -0.38998889923095703,
+        "add_delta": -0.7030518054962158,
+        "gi": 0.3130629062652588
+      },
+      {
+        "gene": "MT-ND4",
+        "combo_delta": -0.061658382415771484,
+        "add_delta": -0.29948723316192627,
+        "gi": 0.23782885074615479
+      },
+      {
+        "gene": "MT-CYB",
+        "combo_delta": -0.2931332588195801,
+        "add_delta": -0.5299762487411499,
+        "gi": 0.23684298992156982
+      },
+      {
+        "gene": "RPS3",
+        "combo_delta": 0.12389135360717773,
+        "add_delta": 0.35733067989349365,
+        "gi": -0.23343932628631592
+      }
+    ]
+  },
+  {
+    "final_rank": 2,
+    "pair": "Fluconazole+Imipramine",
+    "drug_a_name": "Fluconazole",
+    "drug_b_name": "Imipramine",
+    "subscores_cg": {
+      "combo_prolif_delta": 0.004959738068282604,
+      "combo_resist_delta": 0.0007302468409761786,
+      "combo_death_delta": 0.014907524389855098,
+      "best_single_prolif_min": 0.004959738068282604,
+      "best_single_resist_min": -0.004777686507441104,
+      "best_single_death_max": 0.00979392549925251
+    },
+    "top_scoring_down_genes": [
+      {
+        "gene": "EGFR",
+        "delta": -0.06310340762138367
+      },
+      {
+        "gene": "VIM",
+        "delta": -0.01794111728668213
+      },
+      {
+        "gene": "XIAP",
+        "delta": -0.012916162610054016
+      },
+      {
+        "gene": "CD44",
+        "delta": -0.009583324193954468
+      }
+    ],
+    "top_scoring_up_genes": [
+      {
+        "gene": "GADD45B",
+        "delta": 0.07379955798387527
+      },
+      {
+        "gene": "ATF4",
+        "delta": 0.07229586690664291
+      },
+      {
+        "gene": "ATF3",
+        "delta": 0.060128748416900635
+      },
+      {
+        "gene": "SESN2",
+        "delta": 0.03863636031746864
+      }
+    ],
+    "top_nonadditive_genes": [
+      {
+        "gene": "MT-CYB",
+        "combo_delta": -0.4012042284011841,
+        "add_delta": -0.9132295846939087,
+        "gi": 0.5120253562927246
+      },
+      {
+        "gene": "MT-CO3",
+        "combo_delta": -0.3244667053222656,
+        "add_delta": -0.7686645984649658,
+        "gi": 0.4441978931427002
+      },
+      {
+        "gene": "MT-CO1",
+        "combo_delta": -0.4058668613433838,
+        "add_delta": -0.8468749523162842,
+        "gi": 0.4410080909729004
+      },
+      {
+        "gene": "MT-ATP6",
+        "combo_delta": -0.3604733943939209,
+        "add_delta": -0.7431442737579346,
+        "gi": 0.38267087936401367
+      },
+      {
+        "gene": "EEF1A1",
+        "combo_delta": 0.0898979902267456,
+        "add_delta": 0.43172645568847656,
+        "gi": -0.34182846546173096
+      }
+    ]
+  },
+  {
+    "final_rank": 3,
+    "pair": "Diphenhydramine+Rasagiline",
+    "drug_a_name": "Diphenhydramine",
+    "drug_b_name": "Rasagiline",
+    "subscores_cg": {
+      "combo_prolif_delta": 0.004959738068282604,
+      "combo_resist_delta": -0.005670274631120265,
+      "combo_death_delta": 0.005296758124313783,
+      "best_single_prolif_min": 0.0048061726614832875,
+      "best_single_resist_min": -0.0003391696373000741,
+      "best_single_death_max": 0.005296758124313783
+    },
+    "top_scoring_down_genes": [
+      {
+        "gene": "VIM",
+        "delta": -0.1715707778930664
+      },
+      {
+        "gene": "EGFR",
+        "delta": -0.03902006149291992
+      },
+      {
+        "gene": "XIAP",
+        "delta": -0.012916162610054016
+      },
+      {
+        "gene": "CD44",
+        "delta": -0.009583324193954468
+      }
+    ],
+    "top_scoring_up_genes": [
+      {
+        "gene": "ATF3",
+        "delta": 0.029677599668502808
+      },
+      {
+        "gene": "GADD45B",
+        "delta": 0.025785177946090698
+      },
+      {
+        "gene": "GADD45A",
+        "delta": 0.02086670696735382
+      },
+      {
+        "gene": "ATF4",
+        "delta": 0.01918388158082962
+      }
+    ],
+    "top_nonadditive_genes": [
+      {
+        "gene": "MT-CO1",
+        "combo_delta": -0.12942051887512207,
+        "add_delta": -0.7117393016815186,
+        "gi": 0.5823187828063965
+      },
+      {
+        "gene": "MT-ATP6",
+        "combo_delta": -0.18175721168518066,
+        "add_delta": -0.7204651832580566,
+        "gi": 0.538707971572876
+      },
+      {
+        "gene": "MT-CO3",
+        "combo_delta": -0.2868225574493408,
+        "add_delta": -0.6776418685913086,
+        "gi": 0.3908193111419678
+      },
+      {
+        "gene": "MT-CYB",
+        "combo_delta": -0.07310700416564941,
+        "add_delta": -0.46065378189086914,
+        "gi": 0.3875467777252197
+      },
+      {
+        "gene": "MT2A",
+        "combo_delta": -0.09057807922363281,
+        "add_delta": -0.45834338665008545,
+        "gi": 0.36776530742645264
+      }
+    ]
+  },
+  {
+    "final_rank": 4,
+    "pair": "Buspirone+Mebendazole",
+    "drug_a_name": "Buspirone",
+    "drug_b_name": "Mebendazole",
+    "subscores_cg": {
+      "combo_prolif_delta": 0.004959738068282604,
+      "combo_resist_delta": -0.005605329410172999,
+      "combo_death_delta": 0.005296758124313783,
+      "best_single_prolif_min": 0.003440000303089619,
+      "best_single_resist_min": 0.002330558164976537,
+      "best_single_death_max": 0.005296758124313783
+    },
+    "top_scoring_down_genes": [
+      {
+        "gene": "VIM",
+        "delta": -0.1702718734741211
+      },
+      {
+        "gene": "EGFR",
+        "delta": -0.03902006149291992
+      },
+      {
+        "gene": "XIAP",
+        "delta": -0.012916162610054016
+      },
+      {
+        "gene": "CD44",
+        "delta": -0.009583324193954468
+      }
+    ],
+    "top_scoring_up_genes": [
+      {
+        "gene": "ATF3",
+        "delta": 0.029677599668502808
+      },
+      {
+        "gene": "GADD45B",
+        "delta": 0.025785177946090698
+      },
+      {
+        "gene": "GADD45A",
+        "delta": 0.02086670696735382
+      },
+      {
+        "gene": "ATF4",
+        "delta": 0.01918388158082962
+      }
+    ],
+    "top_nonadditive_genes": [
+      {
+        "gene": "MT-ATP6",
+        "combo_delta": -0.2329418659210205,
+        "add_delta": -0.8110730648040771,
+        "gi": 0.5781311988830566
+      },
+      {
+        "gene": "MT-CYB",
+        "combo_delta": -0.0781397819519043,
+        "add_delta": -0.6383523941040039,
+        "gi": 0.5602126121520996
+      },
+      {
+        "gene": "MT-CO1",
+        "combo_delta": -0.3261094093322754,
+        "add_delta": -0.7788639068603516,
+        "gi": 0.45275449752807617
+      },
+      {
+        "gene": "MT-CO3",
+        "combo_delta": -0.27594828605651855,
+        "add_delta": -0.7019932270050049,
+        "gi": 0.42604494094848633
+      },
+      {
+        "gene": "MT-ND4",
+        "combo_delta": -0.15632843971252441,
+        "add_delta": -0.5333236455917358,
+        "gi": 0.3769952058792114
+      }
+    ]
+  },
+  {
+    "final_rank": 5,
+    "pair": "Risperidone+Tamoxifen",
+    "drug_a_name": "Risperidone",
+    "drug_b_name": "Tamoxifen",
+    "subscores_cg": {
+      "combo_prolif_delta": 0.004959738068282604,
+      "combo_resist_delta": -0.002407134906388819,
+      "combo_death_delta": 0.005296758124313783,
+      "best_single_prolif_min": -0.0009637068957090378,
+      "best_single_resist_min": 0.0017570839961990714,
+      "best_single_death_max": 0.005296758124313783
+    },
+    "top_scoring_down_genes": [
+      {
+        "gene": "VIM",
+        "delta": -0.1063079833984375
+      },
+      {
+        "gene": "EGFR",
+        "delta": -0.03902006149291992
+      },
+      {
+        "gene": "XIAP",
+        "delta": -0.012916162610054016
+      },
+      {
+        "gene": "CD44",
+        "delta": -0.009583324193954468
+      }
+    ],
+    "top_scoring_up_genes": [
+      {
+        "gene": "ATF3",
+        "delta": 0.029677599668502808
+      },
+      {
+        "gene": "GADD45B",
+        "delta": 0.025785177946090698
+      },
+      {
+        "gene": "GADD45A",
+        "delta": 0.02086670696735382
+      },
+      {
+        "gene": "ATF4",
+        "delta": 0.01918388158082962
+      }
+    ],
+    "top_nonadditive_genes": [
+      {
+        "gene": "MT-CO3",
+        "combo_delta": -0.20255041122436523,
+        "add_delta": -0.6409404277801514,
+        "gi": 0.43839001655578613
+      },
+      {
+        "gene": "MT-ATP6",
+        "combo_delta": -0.14988255500793457,
+        "add_delta": -0.5781214237213135,
+        "gi": 0.4282388687133789
+      },
+      {
+        "gene": "MT-ND1",
+        "combo_delta": -0.14326345920562744,
+        "add_delta": -0.4737268090248108,
+        "gi": 0.33046334981918335
+      },
+      {
+        "gene": "MT-CO2",
+        "combo_delta": -0.01137232780456543,
+        "add_delta": -0.32305908203125,
+        "gi": 0.31168675422668457
+      },
+      {
+        "gene": "MT-ND4",
+        "combo_delta": -0.061658382415771484,
+        "add_delta": -0.3351266384124756,
+        "gi": 0.2734682559967041
+      }
+    ]
+  }
+]

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>5 Cheap Generic Drug Combos Predicted for Resistant Brain Cancer | wren-open</title>
+<style>
+  :root {
+    --bg: #F7F5F0;
+    --card: #FFFFFF;
+    --border: #E5E1D8;
+    --ink: #141414;
+    --muted: #5F6368;
+    --emerald: #0F766E;
+    --emerald-soft: #CCFBF1;
+    --coral: #C2410C;
+    --coral-soft: #FFEDD5;
+    --amber-bg: #FEF3C7;
+    --amber-ink: #92400E;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--emerald); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 64px; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+    padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+  }
+  .brand { font-weight: 700; font-size: 15px; letter-spacing: 0.04em; color: var(--emerald); font-family: var(--mono); }
+  .toplinks { display: flex; gap: 16px; font-size: 14px; color: var(--muted); flex-wrap: wrap; }
+  h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  .subtitle { font-size: 18px; color: var(--muted); margin: 0 0 20px; max-width: 780px; }
+  .notice {
+    background: var(--amber-bg); color: var(--amber-ink); border: 1px solid #FDE68A;
+    border-radius: 10px; padding: 12px 16px; font-size: 14px; margin-bottom: 28px;
+  }
+  .kpis {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 36px;
+  }
+  .kpi {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px;
+  }
+  .kpi-num { font-size: 26px; font-weight: 700; font-family: var(--mono); color: var(--emerald); line-height: 1.2; }
+  .kpi-lbl { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  h2 { font-size: 22px; margin: 36px 0 8px; letter-spacing: -0.01em; }
+  .sec-sub { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+  .cards { display: grid; gap: 14px; }
+  .combo-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px;
+    transition: border-color 0.15s ease;
+  }
+  .combo-card.top-tier { border-left: 4px solid var(--emerald); }
+  .combo-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+  .combo-title { font-size: 19px; font-weight: 700; margin: 0; }
+  .rank-pill {
+    display: inline-block; background: var(--emerald); color: #fff; font-family: var(--mono);
+    font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; margin-right: 8px;
+  }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    font-size: 12px; padding: 3px 9px; border-radius: 999px; background: #EFECE4; color: #374151; font-weight: 500;
+  }
+  .badge.good { background: var(--emerald-soft); color: #115E59; }
+  .badge.note { background: var(--amber-bg); color: var(--amber-ink); }
+  .uses { color: var(--muted); font-size: 14px; margin: 6px 0 12px; }
+  .bar-row { display: flex; align-items: center; gap: 12px; margin: 10px 0; }
+  .bar-track {
+    flex: 1; height: 12px; background: #EFECE4; border-radius: 999px; overflow: hidden; position: relative;
+  }
+  .bar-fill { height: 100%; background: var(--emerald); border-radius: 999px; }
+  .mono-nums { font-family: var(--mono); font-size: 13px; color: var(--ink); }
+  .bio-line { font-size: 14px; margin: 8px 0 0; color: #262626; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 12px; }
+  .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+  .panel h3 { margin: 0 0 4px; font-size: 16px; }
+  .panel-sub { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+  svg { width: 100%; height: auto; display: block; }
+  .tooltip {
+    position: fixed; pointer-events: none; background: #141414; color: #fff; font-size: 12px;
+    padding: 8px 10px; border-radius: 8px; font-family: var(--mono); opacity: 0; transition: opacity 0.1s;
+    z-index: 50; max-width: 280px; line-height: 1.4;
+  }
+  .table-controls { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; align-items: center; }
+  input[type="search"], select {
+    padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card);
+    font-size: 14px; font-family: var(--sans);
+  }
+  .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { background: #FAF8F4; font-weight: 600; color: var(--muted); cursor: pointer; user-select: none; white-space: nowrap; }
+  th:hover { color: var(--ink); }
+  td.num { font-family: var(--mono); text-align: right; }
+  .lim-box {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 22px; margin-top: 18px;
+  }
+  .lim-box ul { margin: 8px 0 0 18px; padding: 0; }
+  .lim-box li { margin-bottom: 8px; font-size: 14px; }
+  .downloads { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .dl-btn {
+    display: inline-block; padding: 8px 13px; border: 1px solid var(--border); border-radius: 8px;
+    background: #FAF8F4; font-family: var(--mono); font-size: 12.5px; color: var(--ink);
+  }
+  .dl-btn:hover { border-color: var(--emerald); color: var(--emerald); text-decoration: none; }
+  footer { margin-top: 42px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="tooltip" id="tip"></div>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">wren-open</div>
+    <div class="toplinks">
+      <a href="#top5">Top 5 Combos</a>
+      <a href="#validation">Out-of-Sample Proof</a>
+      <a href="#wetlab">Wet-Lab GBM Check</a>
+      <a href="#table">All 35 Verified Pairs</a>
+      <a href="#data">Download CC BY 4.0</a>
+      <a href="mailto:wrenopen@proton.me">wrenopen@proton.me</a>
+    </div>
+  </div>
+
+  <h1>5 cheap generic drug combos predicted to kill resistant brain cancer cells</h1>
+  <p class="subtitle">Found using Google DeepMind's CellGemma + WREN. Screened across 3,091 pairs of off-patent FDA-approved pills on patient-derived resistant glioblastoma cells. Free for labs to test.</p>
+
+  <div class="notice">
+    <strong>Early in-silico predictions, not medical advice:</strong> These combinations were ranked computationally using <code>GSE253648 / GSM8024543</code> resistant patient glioblastoma cells, 4-bit <code>google/cellgemma-e4b</code>, and <code>WREN-v2.1</code>. None of the 5 pairs have been tested in a wet-lab dish yet.
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="kpi-num">3,091</div><div class="kpi-lbl">Safety-eligible cheap generic pairs screened (from 80 off-patent drugs)</div></div>
+    <div class="kpi"><div class="kpi-num">62.2%</div><div class="kpi-lbl">Lower 2,500-gene error for WREN vs naive A + B addition in Stage 2 LOPO CV (3.70s CPU screen)</div></div>
+    <div class="kpi"><div class="kpi-num">p = 0.0326</div><div class="kpi-lbl">Synergy enrichment of WREN Top 25 vs 10 random pairs in fresh CellGemma runs (r = 0.479, rho = 0.490)</div></div>
+    <div class="kpi"><div class="kpi-num">99.8%</div><div class="kpi-lbl">WREN win rate vs A + B on real published wet-lab GBM drug screens (433 / 434 combos, sciPlex_4)</div></div>
+  </div>
+
+  <h2 id="top5">Final Top 5 Dual-Consensus Combos</h2>
+  <p class="sec-sub">Pre-registered consensus rules: both CellGemma and WREN predict positive synergy (Excess &gt; 0), both outperform standard chemo (Temozolomide = -0.00099), both drugs cross or moderately cross the blood-brain barrier, and all 5 have 0 prior PubMed papers together in glioma/glioblastoma. Pairs #1 and #2 show the strongest multi-pathway signal; #3, #4, and #5 are driven primarily by lowering mesenchymal invasion marker <code>VIM</code>.</p>
+  <div class="cards" id="top5-cards"></div>
+
+  <h2 id="validation">Independent Stage 3 Verification (35 Unseen Pairs)</h2>
+  <p class="sec-sub">Stage 3 tested WREN's Top 25 candidates alongside 10 randomly sampled control pairs inside independent CellGemma native 2-drug simulations.</p>
+  <div class="grid-2">
+    <div class="panel">
+      <h3>WREN Prediction vs Independent CellGemma KillScore</h3>
+      <p class="panel-sub">Pearson r = 0.479, Spearman rho = 0.490 across 35 held-out pairs (dashed line = Temozolomide -0.00099)</p>
+      <svg id="scatter-svg" viewBox="0 0 460 300"></svg>
+    </div>
+    <div class="panel">
+      <h3>Synergy Over Best Single Drug (CellGemma Excess)</h3>
+      <p class="panel-sub">WREN Top 25 (+0.00038) vs Random Control 10 (-0.00057), Mann-Whitney p = 0.0326</p>
+      <svg id="excess-svg" viewBox="0 0 460 300"></svg>
+    </div>
+  </div>
+
+  <h2 id="wetlab">Separate Real Wet-Lab Proof on Human Brain Cancer Drugs (sciPlex_4 / GSE225775)</h2>
+  <p class="sec-sub">To test WREN directly on real lab drug measurements (not AI simulations), we benchmarked frozen WREN-v2.1 across biological replicates in all 3 human glioblastoma cell lines in <code>sciPlex_4</code> (22 drugs paired with Trametinib, Leave-One-Drug-Out across all 4 doses on top 500 training genes). Caveat: every pair in sciPlex_4 shares one common anchor drug (Trametinib).</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>GBM Cell Line (Direction)</th>
+          <th style="text-align:right">Combos</th>
+          <th style="text-align:right">Raw A+B RMSE</th>
+          <th style="text-align:right">TramOnly RMSE</th>
+          <th style="text-align:right">WREN RMSE</th>
+          <th style="text-align:right">WREN Cos</th>
+          <th style="text-align:right">Win Rate vs A+B</th>
+          <th style="text-align:right">Wilcoxon p</th>
+        </tr>
+      </thead>
+      <tbody id="wetlab-tbody"></tbody>
+    </table>
+  </div>
+
+  <h2 id="table">All 35 Independently Verified Drug Pairs</h2>
+  <div class="table-controls">
+    <input type="search" id="search-box" placeholder="Filter by drug name..." />
+    <select id="group-filter">
+      <option value="all">All 35 Pairs</option>
+      <option value="wren_top25">WREN Top 25</option>
+      <option value="random_ctrl10">Random Control 10</option>
+    </select>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th data-col="pair">Drug Pair</th>
+          <th data-col="group">Arm</th>
+          <th data-col="kill_score_cg" style="text-align:right">CellGemma KillScore</th>
+          <th data-col="excess_cg" style="text-align:right">CellGemma Excess</th>
+          <th data-col="kill_score_wren" style="text-align:right">WREN KillScore</th>
+          <th data-col="excess_wren" style="text-align:right">WREN Excess</th>
+          <th data-col="dual_consensus_score" style="text-align:right">Consensus Z</th>
+        </tr>
+      </thead>
+      <tbody id="verify-tbody"></tbody>
+    </table>
+  </div>
+
+  <h2 id="data">Honest Limitations &amp; Open Data (CC BY 4.0)</h2>
+  <div class="lim-box">
+    <strong>Four limitations readers should know upfront:</strong>
+    <ul>
+      <li><strong>4-bit Colab T4 sampling budget:</strong> Stage 1 to 3 <code>CellGemma</code> runs used <code>4bit_bf16</code> quantization across <code>3</code> disjoint patient pseudobulks (<code>MAX_NEW_TOKENS = 440</code>) per prompt due to T4 VRAM limits.</li>
+      <li><strong>Small 60-gene averages &amp; wide confidence intervals:</strong> Because CellGemma returns the top ~160 to 220 changed genes per run out of 19,720, average shifts across all 60 pre-registered genes are small (<code>+0.0009</code> to <code>+0.0041</code>) and WREN's conservative 90% intervals still cross zero.</li>
+      <li><strong>Uneven pathway breadth &amp; control-arm disclosure:</strong> Pairs #1 and #2 move multiple proliferation, resistance, and stress/apoptosis genes (<code>ATF3</code>, <code>ATF4</code>, <code>GADD45B</code>, <code>TP53I3</code>, <code>EGFR</code>, <code>VIM</code>), whereas #3, #4, and #5 rely primarily on lowering <code>VIM</code>. Pair #4 (<code>Buspirone + Mebendazole</code>) entered the 35-pair check via the 10-pair random control arm where WREN had still predicted positive <code>Excess (+0.00030)</code> and CellGemma jumped higher.</li>
+      <li><strong>Mixed raw enrichment vs synergy enrichment:</strong> On raw <code>KillScore</code>, WREN's Top 25 averaged higher than the 10 random pairs (<code>+0.00043</code> vs <code>+0.00015</code>) without statistical significance (<code>p = 0.392</code>), whereas synergy over best single drug (<code>Excess</code>) was significant (<code>p = 0.0326</code>). None of the 5 pairs have wet-lab dish confirmation yet.</li>
+    </ul>
+    <p style="font-size:13px; color:var(--muted); margin-top:14px;">
+      Frozen pre-registered protocol SHA-256: <code id="proto-sha"></code>
+    </p>
+    <div class="downloads">
+      <a class="dl-btn" href="data/final_top5_combos.json" download>final_top5_combos.json</a>
+      <a class="dl-btn" href="data/top5_pathway_details.json" download>top5_pathway_details.json</a>
+      <a class="dl-btn" href="data/final_verification_table.csv" download>final_verification_table.csv</a>
+      <a class="dl-btn" href="data/wren_full_screen_predictions.csv" download>wren_full_screen_predictions.csv (3,063 pairs)</a>
+      <a class="dl-btn" href="data/sciplex4_gbm_benchmark_results.json" download>sciplex4_gbm_benchmark_results.json</a>
+      <a class="dl-btn" href="data/protocol_manifest.json" download>protocol_manifest.json</a>
+      <a class="dl-btn" href="data/drug_library.json" download>drug_library.json</a>
+      <a class="dl-btn" href="data/sha256.json" download>sha256.json</a>
+    </div>
+  </div>
+
+  <footer>
+    Published under CC BY 4.0 by <strong>wren-open</strong> | <a href="mailto:wrenopen@proton.me">wrenopen@proton.me</a> | Built for open academic lab verification.
+  </footer>
+</div>
+
+<script>
+const DATA = {"protocol_sha256": "ddb30ed00773425be3ac836ebdb4cd43ce0ba91dad4f9aa12efe7c7762e7dbfa", "protocol": {"project": "CellGemma + WREN-v2.1 Resistant Human Glioblastoma Generic Drug Combo Discovery", "baseline_dataset": {"geo_series": "GSE253648", "geo_sample": "GSM8024543", "description": "BT935 patient-derived human GBM cells, 7d TMZRT treatment (Resistant)", "organism": "Homo sapiens", "decoder": "tahoe", "target_sum": 1543.0, "n_pseudobulks_total": 9, "prompt_pb_indices": [0, 1, 3, 4, 6, 7], "qc_stats": {"raw_cells": 12389, "qc_cells": 11327, "raw_features": 36601, "matched_tahoe_genes": 19138, "expressed_tahoe_genes": 17393}}, "library": {"n_generics": 80, "n_benchmarks": 1, "total_single_tasks": 81, "concentration_uM": 5.0}, "gene_sets": {"prolif_down": ["MKI67", "TOP2A", "CDK1", "CCNB1", "CCNB2", "CCNA2", "BIRC5", "AURKA", "AURKB", "BUB1", "BUB1B", "PLK1", "PCNA", "MCM2", "MCM4", "MCM6", "TYMS", "RRM2", "CENPF", "UBE2C"], "resist_stem_down": ["MGMT", "SOX2", "OLIG2", "NES", "PROM1", "MYC", "EGFR", "PDGFRA", "CDK4", "MDM2", "BCL2", "BCL2L1", "MCL1", "XIAP", "STAT3", "NFKB1", "CD44", "VIM", "HIF1A", "VEGFA"], "death_arrest_up": ["CDKN1A", "GADD45A", "GADD45B", "BBC3", "PMAIP1", "BAX", "BAK1", "BID", "CASP3", "CASP7", "TNFRSF10B", "FAS", "DDIT3", "ATF3", "ATF4", "CHAC1", "TRIB3", "SESN2", "TP53I3", "BTG2"]}, "scoring_formulas": {"KillScore": "(-mean(delta[prolif_down]) - mean(delta[resist_stem_down]) + mean(delta[death_arrest_up])) / 3.0", "Excess": "KillScore(delta_AB) - max(KillScore(delta_A), KillScore(delta_B))", "DualConsensusScore": "0.5 * z(KillScore_WREN) + 0.5 * z(KillScore_CG) + 0.5 * z(Excess_WREN) + 0.5 * z(Excess_CG)"}, "safety_exclusions": {"exclude_benchmark_control": true, "exclude_same_mechanism_class": true, "exclude_maoi_plus_serotonergic": true, "exclude_dual_high_qt_risk": true, "require_bbb_for_final_top5": ["high", "moderate"]}, "stage_budgets": {"stage1_singles": 81, "active_gene_count": 2500, "stage2_wren_pilot_budget": 28, "stage2_design_strategy": "auto", "stage3_wren_top_n": 25, "stage3_random_ctrl_n": 10, "stage3_random_seed": 2026, "final_top_k": 5, "max_pairs_per_drug_top25": 4, "max_pairs_per_drug_top5": 2}, "final_consensus_eligibility": {"wren_excess_gt": 0.0, "cg_excess_gt": 0.0, "wren_kill_gt_tmz": true, "cg_kill_gt_tmz": true}}, "stage2_summary": {"temozolomide_killscore": -0.0009924423345418528, "lopo_pilot_cv": {"n_pilot": 28, "wren_active_rmse": 0.012910266265961685, "raw_active_rmse": 0.0341431059980962, "wren_kill_pearson_r": 0.5044525320667493, "wren_kill_spearman_rho": 0.3875205254515599, "raw_kill_pearson_r": 0.48139002515452023, "raw_kill_spearman_rho": 0.4258347016967706, "lopo_seconds": 10.05257248878479}, "n_test_pairs_screened": 3063, "screen_seconds": 3.7018516063690186}, "top5": [{"pair": "Doxycycline+Fluconazole", "drug_a": "Doxycycline", "drug_b": "Fluconazole", "drug_a_name": "Doxycycline", "drug_b_name": "Fluconazole", "drug_a_use": "Common broad antibiotic", "drug_b_use": "Yeast infection pill", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": true, "group": "wren_top25", "kill_score_wren": 0.0009854473688661691, "kill_ci90_low": -0.011842227205043177, "kill_ci90_high": 0.013813121942775515, "excess_wren": 0.00015156463452714044, "gi_l2_norm": 1.568065719633706, "kill_score_cg": 0.004071946334928119, "best_single_kill_cg": 0.0008345430886644561, "excess_cg": 0.003237403246263663, "tmz_benchmark_kill": -0.000991997190430993, "dual_consensus_score": 2.792926221079146, "selection_tier": "strict_dual_consensus_bbb_gt_tmz", "final_rank": 1, "pubmed_check": {"query": "(\"Doxycycline\"[Title/Abstract]) AND (\"Fluconazole\"[Title/Abstract]) AND (glioblastoma OR glioma)", "pubmed_count": 0, "pmids": [], "sample_titles": [], "status": "novel_in_pubmed_gbm_search"}}, {"pair": "Fluconazole+Imipramine", "drug_a": "Fluconazole", "drug_b": "Imipramine", "drug_a_name": "Fluconazole", "drug_b_name": "Imipramine", "drug_a_use": "Yeast infection pill", "drug_b_use": "Antidepressant / bedwetting pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": true, "group": "wren_top25", "kill_score_wren": 0.0016916638032237058, "kill_ci90_low": -0.010772244963080517, "kill_ci90_high": 0.014155572569527928, "excess_wren": 6.811299935315638e-05, "gi_l2_norm": 1.6468883907890528, "kill_score_cg": 0.0030725131601987716, "best_single_kill_cg": 0.001624211158195976, "excess_cg": 0.0014483020020027956, "tmz_benchmark_kill": -0.000991997190430993, "dual_consensus_score": 2.1799359984533915, "selection_tier": "strict_dual_consensus_bbb_gt_tmz", "final_rank": 2, "pubmed_check": {"query": "(\"Fluconazole\"[Title/Abstract]) AND (\"Imipramine\"[Title/Abstract]) AND (glioblastoma OR glioma)", "pubmed_count": 0, "pmids": [], "sample_titles": [], "status": "novel_in_pubmed_gbm_search"}}, {"pair": "Diphenhydramine+Rasagiline", "drug_a": "Diphenhydramine", "drug_b": "Rasagiline", "drug_a_name": "Diphenhydramine", "drug_b_name": "Rasagiline", "drug_a_use": "Over-the-counter allergy/sleep pill (Benadryl)", "drug_b_use": "Parkinson's pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": true, "group": "wren_top25", "kill_score_wren": 0.0005609172229564286, "kill_ci90_low": -0.014475078875467777, "kill_ci90_high": 0.015596913321380634, "excess_wren": 0.0003066965818892113, "gi_l2_norm": 1.7085493406796881, "kill_score_cg": 0.0020024315623838143, "best_single_kill_cg": 0.0002548809953926443, "excess_cg": 0.00174755056699117, "tmz_benchmark_kill": -0.000991997190430993, "dual_consensus_score": 1.357405053906862, "selection_tier": "strict_dual_consensus_bbb_gt_tmz", "final_rank": 3, "pubmed_check": {"query": "(\"Diphenhydramine\"[Title/Abstract]) AND (\"Rasagiline\"[Title/Abstract]) AND (glioblastoma OR glioma)", "pubmed_count": 0, "pmids": [], "sample_titles": [], "status": "novel_in_pubmed_gbm_search"}}, {"pair": "Buspirone+Mebendazole", "drug_a": "Buspirone", "drug_b": "Mebendazole", "drug_a_name": "Buspirone", "drug_b_name": "Mebendazole", "drug_a_use": "Common anti-anxiety pill", "drug_b_use": "Over-the-counter pinworm pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": true, "group": "random_ctrl10", "kill_score_wren": -0.0003678133990171392, "kill_ci90_low": -0.013390308518420005, "kill_ci90_high": 0.012654681720385728, "excess_wren": 0.00029735965829007395, "gi_l2_norm": 1.5853130026240776, "kill_score_cg": 0.0019807831554013926, "best_single_kill_cg": -0.0006645127029817861, "excess_cg": 0.0026452958583831785, "tmz_benchmark_kill": -0.000991997190430993, "dual_consensus_score": 1.076007592415772, "selection_tier": "strict_dual_consensus_bbb_gt_tmz", "final_rank": 4, "pubmed_check": {"query": "(\"Buspirone\"[Title/Abstract]) AND (\"Mebendazole\"[Title/Abstract]) AND (glioblastoma OR glioma)", "pubmed_count": 0, "pmids": [], "sample_titles": [], "status": "novel_in_pubmed_gbm_search"}}, {"pair": "Risperidone+Tamoxifen", "drug_a": "Risperidone", "drug_b": "Tamoxifen", "drug_a_name": "Risperidone", "drug_b_name": "Tamoxifen", "drug_a_use": "Common psychiatric med", "drug_b_use": "Hormone & PKC-inhibitor pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": true, "group": "wren_top25", "kill_score_wren": 0.0003243886703423055, "kill_ci90_low": -0.01432619370477403, "kill_ci90_high": 0.014974971045458642, "excess_wren": 0.0006864800562526273, "gi_l2_norm": 1.380556344947146, "kill_score_cg": 0.0009147183208066658, "best_single_kill_cg": -0.000361431031584895, "excess_cg": 0.0012761493523915607, "tmz_benchmark_kill": -0.000991997190430993, "dual_consensus_score": 0.9206982569753601, "selection_tier": "strict_dual_consensus_bbb_gt_tmz", "final_rank": 5, "pubmed_check": {"query": "(\"Risperidone\"[Title/Abstract]) AND (\"Tamoxifen\"[Title/Abstract]) AND (glioblastoma OR glioma)", "pubmed_count": 0, "pmids": [], "sample_titles": [], "status": "novel_in_pubmed_gbm_search"}}], "oos_metrics": {"n_verified_pairs": 35, "pearson_r_killscore": 0.4786813110226263, "spearman_rho_killscore": 0.4904761904761905, "rmse_killscore": 0.0013015730202389916, "wren_top25_mean_cg_kill": 0.0004278260868935225, "random_ctrl10_mean_cg_kill": 0.000150628386278792, "enrichment_kill_mannwhitney_p": 0.39209561470080956, "wren_top25_mean_cg_excess": 0.00037722001923248165, "random_ctrl10_mean_cg_excess": -0.0005703420471642555, "enrichment_excess_mannwhitney_p": 0.03259162277809841}, "bio_details": [{"final_rank": 1, "pair": "Doxycycline+Fluconazole", "drug_a_name": "Doxycycline", "drug_b_name": "Fluconazole", "subscores_cg": {"combo_prolif_delta": 0.0011955386027693749, "combo_resist_delta": 0.0002930586924776435, "combo_death_delta": 0.013704436300031375, "best_single_prolif_min": 0.004959738068282604, "best_single_resist_min": -0.002135716215707362, "best_single_death_max": 0.00979392549925251}, "top_scoring_down_genes": [{"gene": "VIM", "delta": -0.0413663387298584}, {"gene": "EGFR", "delta": -0.03902006149291992}, {"gene": "MCM4", "delta": -0.019395485520362854}, {"gene": "AURKA", "delta": -0.018327251076698303}], "top_scoring_up_genes": [{"gene": "ATF3", "delta": 0.08789975941181183}, {"gene": "GADD45B", "delta": 0.08207011967897415}, {"gene": "TP53I3", "delta": 0.04605044797062874}, {"gene": "GADD45A", "delta": 0.02086670696735382}], "top_nonadditive_genes": [{"gene": "MT-CO3", "combo_delta": -0.32422685623168945, "add_delta": -0.659639835357666, "gi": 0.33541297912597656}, {"gene": "MT-ATP6", "combo_delta": -0.38998889923095703, "add_delta": -0.7030518054962158, "gi": 0.3130629062652588}, {"gene": "MT-ND4", "combo_delta": -0.061658382415771484, "add_delta": -0.29948723316192627, "gi": 0.23782885074615479}, {"gene": "MT-CYB", "combo_delta": -0.2931332588195801, "add_delta": -0.5299762487411499, "gi": 0.23684298992156982}, {"gene": "RPS3", "combo_delta": 0.12389135360717773, "add_delta": 0.35733067989349365, "gi": -0.23343932628631592}]}, {"final_rank": 2, "pair": "Fluconazole+Imipramine", "drug_a_name": "Fluconazole", "drug_b_name": "Imipramine", "subscores_cg": {"combo_prolif_delta": 0.004959738068282604, "combo_resist_delta": 0.0007302468409761786, "combo_death_delta": 0.014907524389855098, "best_single_prolif_min": 0.004959738068282604, "best_single_resist_min": -0.004777686507441104, "best_single_death_max": 0.00979392549925251}, "top_scoring_down_genes": [{"gene": "EGFR", "delta": -0.06310340762138367}, {"gene": "VIM", "delta": -0.01794111728668213}, {"gene": "XIAP", "delta": -0.012916162610054016}, {"gene": "CD44", "delta": -0.009583324193954468}], "top_scoring_up_genes": [{"gene": "GADD45B", "delta": 0.07379955798387527}, {"gene": "ATF4", "delta": 0.07229586690664291}, {"gene": "ATF3", "delta": 0.060128748416900635}, {"gene": "SESN2", "delta": 0.03863636031746864}], "top_nonadditive_genes": [{"gene": "MT-CYB", "combo_delta": -0.4012042284011841, "add_delta": -0.9132295846939087, "gi": 0.5120253562927246}, {"gene": "MT-CO3", "combo_delta": -0.3244667053222656, "add_delta": -0.7686645984649658, "gi": 0.4441978931427002}, {"gene": "MT-CO1", "combo_delta": -0.4058668613433838, "add_delta": -0.8468749523162842, "gi": 0.4410080909729004}, {"gene": "MT-ATP6", "combo_delta": -0.3604733943939209, "add_delta": -0.7431442737579346, "gi": 0.38267087936401367}, {"gene": "EEF1A1", "combo_delta": 0.0898979902267456, "add_delta": 0.43172645568847656, "gi": -0.34182846546173096}]}, {"final_rank": 3, "pair": "Diphenhydramine+Rasagiline", "drug_a_name": "Diphenhydramine", "drug_b_name": "Rasagiline", "subscores_cg": {"combo_prolif_delta": 0.004959738068282604, "combo_resist_delta": -0.005670274631120265, "combo_death_delta": 0.005296758124313783, "best_single_prolif_min": 0.0048061726614832875, "best_single_resist_min": -0.0003391696373000741, "best_single_death_max": 0.005296758124313783}, "top_scoring_down_genes": [{"gene": "VIM", "delta": -0.1715707778930664}, {"gene": "EGFR", "delta": -0.03902006149291992}, {"gene": "XIAP", "delta": -0.012916162610054016}, {"gene": "CD44", "delta": -0.009583324193954468}], "top_scoring_up_genes": [{"gene": "ATF3", "delta": 0.029677599668502808}, {"gene": "GADD45B", "delta": 0.025785177946090698}, {"gene": "GADD45A", "delta": 0.02086670696735382}, {"gene": "ATF4", "delta": 0.01918388158082962}], "top_nonadditive_genes": [{"gene": "MT-CO1", "combo_delta": -0.12942051887512207, "add_delta": -0.7117393016815186, "gi": 0.5823187828063965}, {"gene": "MT-ATP6", "combo_delta": -0.18175721168518066, "add_delta": -0.7204651832580566, "gi": 0.538707971572876}, {"gene": "MT-CO3", "combo_delta": -0.2868225574493408, "add_delta": -0.6776418685913086, "gi": 0.3908193111419678}, {"gene": "MT-CYB", "combo_delta": -0.07310700416564941, "add_delta": -0.46065378189086914, "gi": 0.3875467777252197}, {"gene": "MT2A", "combo_delta": -0.09057807922363281, "add_delta": -0.45834338665008545, "gi": 0.36776530742645264}]}, {"final_rank": 4, "pair": "Buspirone+Mebendazole", "drug_a_name": "Buspirone", "drug_b_name": "Mebendazole", "subscores_cg": {"combo_prolif_delta": 0.004959738068282604, "combo_resist_delta": -0.005605329410172999, "combo_death_delta": 0.005296758124313783, "best_single_prolif_min": 0.003440000303089619, "best_single_resist_min": 0.002330558164976537, "best_single_death_max": 0.005296758124313783}, "top_scoring_down_genes": [{"gene": "VIM", "delta": -0.1702718734741211}, {"gene": "EGFR", "delta": -0.03902006149291992}, {"gene": "XIAP", "delta": -0.012916162610054016}, {"gene": "CD44", "delta": -0.009583324193954468}], "top_scoring_up_genes": [{"gene": "ATF3", "delta": 0.029677599668502808}, {"gene": "GADD45B", "delta": 0.025785177946090698}, {"gene": "GADD45A", "delta": 0.02086670696735382}, {"gene": "ATF4", "delta": 0.01918388158082962}], "top_nonadditive_genes": [{"gene": "MT-ATP6", "combo_delta": -0.2329418659210205, "add_delta": -0.8110730648040771, "gi": 0.5781311988830566}, {"gene": "MT-CYB", "combo_delta": -0.0781397819519043, "add_delta": -0.6383523941040039, "gi": 0.5602126121520996}, {"gene": "MT-CO1", "combo_delta": -0.3261094093322754, "add_delta": -0.7788639068603516, "gi": 0.45275449752807617}, {"gene": "MT-CO3", "combo_delta": -0.27594828605651855, "add_delta": -0.7019932270050049, "gi": 0.42604494094848633}, {"gene": "MT-ND4", "combo_delta": -0.15632843971252441, "add_delta": -0.5333236455917358, "gi": 0.3769952058792114}]}, {"final_rank": 5, "pair": "Risperidone+Tamoxifen", "drug_a_name": "Risperidone", "drug_b_name": "Tamoxifen", "subscores_cg": {"combo_prolif_delta": 0.004959738068282604, "combo_resist_delta": -0.002407134906388819, "combo_death_delta": 0.005296758124313783, "best_single_prolif_min": -0.0009637068957090378, "best_single_resist_min": 0.0017570839961990714, "best_single_death_max": 0.005296758124313783}, "top_scoring_down_genes": [{"gene": "VIM", "delta": -0.1063079833984375}, {"gene": "EGFR", "delta": -0.03902006149291992}, {"gene": "XIAP", "delta": -0.012916162610054016}, {"gene": "CD44", "delta": -0.009583324193954468}], "top_scoring_up_genes": [{"gene": "ATF3", "delta": 0.029677599668502808}, {"gene": "GADD45B", "delta": 0.025785177946090698}, {"gene": "GADD45A", "delta": 0.02086670696735382}, {"gene": "ATF4", "delta": 0.01918388158082962}], "top_nonadditive_genes": [{"gene": "MT-CO3", "combo_delta": -0.20255041122436523, "add_delta": -0.6409404277801514, "gi": 0.43839001655578613}, {"gene": "MT-ATP6", "combo_delta": -0.14988255500793457, "add_delta": -0.5781214237213135, "gi": 0.4282388687133789}, {"gene": "MT-ND1", "combo_delta": -0.14326345920562744, "add_delta": -0.4737268090248108, "gi": 0.33046334981918335}, {"gene": "MT-CO2", "combo_delta": -0.01137232780456543, "add_delta": -0.32305908203125, "gi": 0.31168675422668457}, {"gene": "MT-ND4", "combo_delta": -0.061658382415771484, "add_delta": -0.3351266384124756, "gi": 0.2734682559967041}]}], "wetlab_results": [{"line": "T98G", "train_rep": "rep1", "test_rep": "rep2", "n_pairs": 81, "n_drugs": 22, "zero_rmse": 0.35873617027911187, "tram_only_rmse": 0.21167010364796077, "raw_add_rmse": 0.23468974114710664, "wren_rmse": 0.1794978011645245, "tram_only_cos": 0.7435961356211208, "raw_add_cos": 0.7713196646814737, "wren_cos": 0.8225085710406354, "raw_add_r": 0.7665021810261794, "wren_r": 0.8182569686246073, "wren_vs_raw_win_rate": 1.0, "wren_vs_raw_wilcoxon_p": 5.362626265112969e-15}, {"line": "T98G", "train_rep": "rep2", "test_rep": "rep1", "n_pairs": 81, "n_drugs": 22, "zero_rmse": 0.3376133693778304, "tram_only_rmse": 0.19295677824025675, "raw_add_rmse": 0.2553280415758722, "wren_rmse": 0.16505704871060384, "tram_only_cos": 0.7673077318395456, "raw_add_cos": 0.7679311453185924, "wren_cos": 0.8402947874554467, "raw_add_r": 0.7644493516722236, "wren_r": 0.8372131224975626, "wren_vs_raw_win_rate": 1.0, "wren_vs_raw_wilcoxon_p": 5.362626265112969e-15}, {"line": "U87MG", "train_rep": "rep1", "test_rep": "rep2", "n_pairs": 58, "n_drugs": 21, "zero_rmse": 0.5431148786011523, "tram_only_rmse": 0.37708849058977534, "raw_add_rmse": 0.4620325941655464, "wren_rmse": 0.32867002770192877, "tram_only_cos": 0.6235016093580067, "raw_add_cos": 0.5698155994128953, "wren_cos": 0.6911029015382966, "raw_add_r": 0.5653241573094021, "wren_r": 0.6853457778620868, "wren_vs_raw_win_rate": 1.0, "wren_vs_raw_wilcoxon_p": 3.5060510731588664e-11}, {"line": "U87MG", "train_rep": "rep2", "test_rep": "rep1", "n_pairs": 58, "n_drugs": 21, "zero_rmse": 0.517892558889773, "tram_only_rmse": 0.3817082809845957, "raw_add_rmse": 0.4758332437053251, "wren_rmse": 0.32027353854078316, "tram_only_cos": 0.6060672787785013, "raw_add_cos": 0.5483077384981523, "wren_cos": 0.6802925959816114, "raw_add_r": 0.5439915880384054, "wren_r": 0.6743379125089457, "wren_vs_raw_win_rate": 1.0, "wren_vs_raw_wilcoxon_p": 3.5060510731588664e-11}, {"line": "A172", "train_rep": "rep1", "test_rep": "rep2", "n_pairs": 78, "n_drugs": 22, "zero_rmse": 0.4657866903944134, "tram_only_rmse": 0.21901774771372928, "raw_add_rmse": 0.272988915051478, "wren_rmse": 0.17642521586120027, "tram_only_cos": 0.8441554917671004, "raw_add_cos": 0.8335688101982802, "wren_cos": 0.8971697743056879, "raw_add_r": 0.8187444511230481, "wren_r": 0.8889525322366675, "wren_vs_raw_win_rate": 0.9871794871794872, "wren_vs_raw_wilcoxon_p": 1.7487840731698426e-14}, {"line": "A172", "train_rep": "rep2", "test_rep": "rep1", "n_pairs": 78, "n_drugs": 22, "zero_rmse": 0.45041357124426906, "tram_only_rmse": 0.21475348100985725, "raw_add_rmse": 0.28529804693218885, "wren_rmse": 0.17970456513591856, "tram_only_cos": 0.8234373638680154, "raw_add_cos": 0.806643654579828, "wren_cos": 0.8832557382726063, "raw_add_r": 0.7894134775888474, "wren_r": 0.8730719419731346, "wren_vs_raw_win_rate": 1.0, "wren_vs_raw_wilcoxon_p": 1.682175044870657e-14}], "verify_rows": [{"pair": "Doxycycline+Fluconazole", "drug_a": "Doxycycline", "drug_b": "Fluconazole", "drug_a_name": "Doxycycline", "drug_b_name": "Fluconazole", "drug_a_use": "Common broad antibiotic", "drug_b_use": "Yeast infection pill", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0009854473688661691", "kill_ci90_low": "-0.011842227205043177", "kill_ci90_high": "0.013813121942775515", "excess_wren": "0.00015156463452714044", "gi_l2_norm": "1.568065719633706", "kill_score_cg": "0.004071946334928119", "best_single_kill_cg": "0.0008345430886644561", "excess_cg": "0.003237403246263663", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "2.792926221079146"}, {"pair": "Carbamazepine+Lovastatin", "drug_a": "Carbamazepine", "drug_b": "Lovastatin", "drug_a_name": "Carbamazepine", "drug_b_name": "Lovastatin", "drug_a_use": "Seizure & nerve pain pill", "drug_b_use": "Cholesterol pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.003874622375324984", "kill_ci90_low": "-0.011714957123304757", "kill_ci90_high": "0.019464201873954725", "excess_wren": "0.00016205071324609582", "gi_l2_norm": "1.6011986436474532", "kill_score_cg": "0.0026238036511737543", "best_single_kill_cg": "0.0037132320164043144", "excess_cg": "-0.0010894283652305601", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "2.5602684298169303"}, {"pair": "Fluconazole+Imipramine", "drug_a": "Fluconazole", "drug_b": "Imipramine", "drug_a_name": "Fluconazole", "drug_b_name": "Imipramine", "drug_a_use": "Yeast infection pill", "drug_b_use": "Antidepressant / bedwetting pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0016916638032237058", "kill_ci90_low": "-0.010772244963080517", "kill_ci90_high": "0.014155572569527928", "excess_wren": "6.811299935315638e-05", "gi_l2_norm": "1.6468883907890528", "kill_score_cg": "0.0030725131601987716", "best_single_kill_cg": "0.001624211158195976", "excess_cg": "0.0014483020020027956", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "2.1799359984533915"}, {"pair": "Diphenhydramine+Rasagiline", "drug_a": "Diphenhydramine", "drug_b": "Rasagiline", "drug_a_name": "Diphenhydramine", "drug_b_name": "Rasagiline", "drug_a_use": "Over-the-counter allergy/sleep pill (Benadryl)", "drug_b_use": "Parkinson's pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0005609172229564286", "kill_ci90_low": "-0.014475078875467777", "kill_ci90_high": "0.015596913321380634", "excess_wren": "0.0003066965818892113", "gi_l2_norm": "1.7085493406796881", "kill_score_cg": "0.0020024315623838143", "best_single_kill_cg": "0.0002548809953926443", "excess_cg": "0.00174755056699117", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "1.357405053906862"}, {"pair": "Fluconazole+Memantine", "drug_a": "Fluconazole", "drug_b": "Memantine", "drug_a_name": "Fluconazole", "drug_b_name": "Memantine", "drug_a_use": "Yeast infection pill", "drug_b_use": "Alzheimer's memory pill (Namenda)", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0010424129556666371", "kill_ci90_low": "-0.010654195135826121", "kill_ci90_high": "0.012739021047159396", "excess_wren": "0.00020853022132760843", "gi_l2_norm": "1.916137254897049", "kill_score_cg": "0.0016551291118958034", "best_single_kill_cg": "0.0008345430886644561", "excess_cg": "0.0008205860232313473", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "1.134859904226692"}, {"pair": "Buspirone+Mebendazole", "drug_a": "Buspirone", "drug_b": "Mebendazole", "drug_a_name": "Buspirone", "drug_b_name": "Mebendazole", "drug_a_use": "Common anti-anxiety pill", "drug_b_use": "Over-the-counter pinworm pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "-0.0003678133990171392", "kill_ci90_low": "-0.013390308518420005", "kill_ci90_high": "0.012654681720385728", "excess_wren": "0.00029735965829007395", "gi_l2_norm": "1.5853130026240776", "kill_score_cg": "0.0019807831554013926", "best_single_kill_cg": "-0.0006645127029817861", "excess_cg": "0.0026452958583831785", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "1.076007592415772"}, {"pair": "Risperidone+Tamoxifen", "drug_a": "Risperidone", "drug_b": "Tamoxifen", "drug_a_name": "Risperidone", "drug_b_name": "Tamoxifen", "drug_a_use": "Common psychiatric med", "drug_b_use": "Hormone & PKC-inhibitor pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0003243886703423055", "kill_ci90_low": "-0.01432619370477403", "kill_ci90_high": "0.014974971045458642", "excess_wren": "0.0006864800562526273", "gi_l2_norm": "1.380556344947146", "kill_score_cg": "0.0009147183208066658", "best_single_kill_cg": "-0.000361431031584895", "excess_cg": "0.0012761493523915607", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.9206982569753601"}, {"pair": "Mefloquine+Rasagiline", "drug_a": "Mefloquine", "drug_b": "Rasagiline", "drug_a_name": "Mefloquine", "drug_b_name": "Rasagiline", "drug_a_use": "Malaria prevention pill", "drug_b_use": "Parkinson's pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00036509178190481835", "kill_ci90_low": "-0.01416222833141519", "kill_ci90_high": "0.014892411895224826", "excess_wren": "0.00011087114083760109", "gi_l2_norm": "1.4828982537710451", "kill_score_cg": "0.001542423030574961", "best_single_kill_cg": "0.0002548809953926443", "excess_cg": "0.0012875420351823167", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.7621292997050745"}, {"pair": "Clomipramine+Risperidone", "drug_a": "Clomipramine", "drug_b": "Risperidone", "drug_a_name": "Clomipramine", "drug_b_name": "Risperidone", "drug_a_use": "OCD & antidepressant pill", "drug_b_use": "Common psychiatric med", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00023152102801929827", "kill_ci90_low": "-0.015120395836332703", "kill_ci90_high": "0.0155834378923713", "excess_wren": "0.00059361241392962", "gi_l2_norm": "1.4869547148795745", "kill_score_cg": "0.0007975971806445159", "best_single_kill_cg": "-0.000361431031584895", "excess_cg": "0.001159028212229411", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.710932556400756"}, {"pair": "Finasteride+Rasagiline", "drug_a": "Finasteride", "drug_b": "Rasagiline", "drug_a_name": "Finasteride", "drug_b_name": "Rasagiline", "drug_a_use": "Hair loss & prostate pill", "drug_b_use": "Parkinson's pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0004211591457718867", "kill_ci90_low": "-0.013288276750781248", "kill_ci90_high": "0.014130595042325021", "excess_wren": "0.00016693850470466943", "gi_l2_norm": "1.7920085806555233", "kill_score_cg": "0.0010421162951388394", "best_single_kill_cg": "0.0002548809953926443", "excess_cg": "0.0007872352997461952", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.47880951234031077"}, {"pair": "Diphenhydramine+Mefloquine", "drug_a": "Diphenhydramine", "drug_b": "Mefloquine", "drug_a_name": "Diphenhydramine", "drug_b_name": "Mefloquine", "drug_a_use": "Over-the-counter allergy/sleep pill (Benadryl)", "drug_b_use": "Malaria prevention pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00033810716522138354", "kill_ci90_low": "-0.014271760347271263", "kill_ci90_high": "0.014947974677714032", "excess_wren": "0.00018085359544895075", "gi_l2_norm": "1.4488153808159392", "kill_score_cg": "0.0009837705501316426", "best_single_kill_cg": "0.00015791392409785954", "excess_cg": "0.0008258566260337831", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.42904481038534514"}, {"pair": "Diphenhydramine+Finasteride", "drug_a": "Diphenhydramine", "drug_b": "Finasteride", "drug_a_name": "Diphenhydramine", "drug_b_name": "Finasteride", "drug_a_use": "Over-the-counter allergy/sleep pill (Benadryl)", "drug_b_use": "Hair loss & prostate pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00038839890599516705", "kill_ci90_low": "-0.01306234410554027", "kill_ci90_high": "0.013839141917530605", "excess_wren": "0.00023114533622273426", "gi_l2_norm": "1.7723084965326235", "kill_score_cg": "0.0006943485248484647", "best_single_kill_cg": "0.00015791392409785954", "excess_cg": "0.0005364346007506052", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.28931388689276266"}, {"pair": "Dipyridamole+Trazodone", "drug_a": "Dipyridamole", "drug_b": "Trazodone", "drug_a_name": "Dipyridamole", "drug_b_name": "Trazodone", "drug_a_use": "Stroke prevention blood thinner pill", "drug_b_use": "Common sleep & anxiety pill", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "-0.0002147493726558508", "kill_ci90_low": "-0.012407139219927863", "kill_ci90_high": "0.011977640474616162", "excess_wren": "0.0014123656619933315", "gi_l2_norm": "1.5036939613020597", "kill_score_cg": "-0.0008588116756679179", "best_single_kill_cg": "-0.001626454680323756", "excess_cg": "0.000767643004655838", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.2813222923121188"}, {"pair": "Lamotrigine+Risperidone", "drug_a": "Lamotrigine", "drug_b": "Risperidone", "drug_a_name": "Lamotrigine", "drug_b_name": "Risperidone", "drug_a_use": "Seizure & mood stabilizer pill", "drug_b_use": "Common psychiatric med", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00021734114790860777", "kill_ci90_low": "-0.012726410701277752", "kill_ci90_high": "0.013161092997094968", "excess_wren": "0.0005794325338189295", "gi_l2_norm": "1.5157804682352727", "kill_score_cg": "5.927668098593131e-05", "best_single_kill_cg": "-0.000361431031584895", "excess_cg": "0.00042070771257082633", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.1616643236371432"}, {"pair": "Fluvoxamine+Tamoxifen", "drug_a": "Fluvoxamine", "drug_b": "Tamoxifen", "drug_a_name": "Fluvoxamine", "drug_b_name": "Tamoxifen", "drug_a_use": "Antidepressant / OCD med", "drug_b_use": "Hormone & PKC-inhibitor pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00037856125014112865", "kill_ci90_low": "-0.014761081873891024", "kill_ci90_high": "0.01551820437417328", "excess_wren": "0.00040190994030264455", "gi_l2_norm": "1.399635729313958", "kill_score_cg": "0.00019764383469009794", "best_single_kill_cg": "-2.2688335836088848e-05", "excess_cg": "0.0002203321705261868", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.11405925947759843"}, {"pair": "Allopurinol+Dipyridamole", "drug_a": "Allopurinol", "drug_b": "Dipyridamole", "drug_a_name": "Allopurinol", "drug_b_name": "Dipyridamole", "drug_a_use": "Common gout prevention pill", "drug_b_use": "Stroke prevention blood thinner pill", "bbb_a": "moderate", "bbb_b": "moderate", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "-0.00043585315649451693", "kill_ci90_low": "-0.013159680135511652", "kill_ci90_high": "0.012287973822522618", "excess_wren": "0.0015965174590965017", "gi_l2_norm": "1.494402827088076", "kill_score_cg": "-0.0013969062657755184", "best_single_kill_cg": "-0.002031710261265592", "excess_cg": "0.0006348039954900736", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.03259471285956547"}, {"pair": "Clomipramine+Tamoxifen", "drug_a": "Clomipramine", "drug_b": "Tamoxifen", "drug_a_name": "Clomipramine", "drug_b_name": "Tamoxifen", "drug_a_use": "OCD & antidepressant pill", "drug_b_use": "Hormone & PKC-inhibitor pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0002610809985074706", "kill_ci90_low": "-0.013596659164661507", "kill_ci90_high": "0.01411882116167645", "excess_wren": "0.0007738135159430304", "gi_l2_norm": "1.6141619022165625", "kill_score_cg": "-0.00043628850495830803", "best_single_kill_cg": "-0.0005120721631101333", "excess_cg": "7.578365815182525e-05", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "0.027439887851984583"}, {"pair": "Finasteride+Meloxicam", "drug_a": "Finasteride", "drug_b": "Meloxicam", "drug_a_name": "Finasteride", "drug_b_name": "Meloxicam", "drug_a_use": "Hair loss & prostate pill", "drug_b_use": "Arthritis pain pill", "bbb_a": "high", "bbb_b": "moderate", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "0.00033685484071476385", "kill_ci90_low": "-0.0124140398701738", "kill_ci90_high": "0.013087749551603328", "excess_wren": "-0.0012856126179354387", "gi_l2_norm": "1.8204209737192396", "kill_score_cg": "0.002587738494912628", "best_single_kill_cg": "0.0016231278129756298", "excess_cg": "0.000964610681936998", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.00041268618834972015"}, {"pair": "Finasteride+Fluvoxamine", "drug_a": "Finasteride", "drug_b": "Fluvoxamine", "drug_a_name": "Finasteride", "drug_b_name": "Fluvoxamine", "drug_a_use": "Hair loss & prostate pill", "drug_b_use": "Antidepressant / OCD med", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00033096923030509137", "kill_ci90_low": "-0.013984362846430695", "kill_ci90_high": "0.014646301307040878", "excess_wren": "0.0002783606793089165", "gi_l2_norm": "1.5972364010887616", "kill_score_cg": "0.0002236187472590247", "best_single_kill_cg": "5.326890532160166e-05", "excess_cg": "0.00017034984193742305", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.013571877611418877"}, {"pair": "Itraconazole+Mefloquine", "drug_a": "Itraconazole", "drug_b": "Mefloquine", "drug_a_name": "Itraconazole", "drug_b_name": "Mefloquine", "drug_a_use": "Antifungal nail/skin pill", "drug_b_use": "Malaria prevention pill", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00018613467631565755", "kill_ci90_low": "-0.015336456171035748", "kill_ci90_high": "0.015708725523667064", "excess_wren": "0.00042599691654138965", "gi_l2_norm": "1.1841572134800238", "kill_score_cg": "-4.912507574772462e-05", "best_single_kill_cg": "-0.00023920188590030502", "excess_cg": "0.0001900768101525804", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.09014397830926163"}, {"pair": "Dipyridamole+Fluoxetine", "drug_a": "Dipyridamole", "drug_b": "Fluoxetine", "drug_a_name": "Dipyridamole", "drug_b_name": "Fluoxetine", "drug_a_use": "Stroke prevention blood thinner pill", "drug_b_use": "Common antidepressant (Prozac)", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "-9.504210502531286e-05", "kill_ci90_low": "-0.01510811586093453", "kill_ci90_high": "0.014918031650883904", "excess_wren": "0.001273883179409452", "gi_l2_norm": "1.283159128868275", "kill_score_cg": "-0.001259979247212565", "best_single_kill_cg": "-0.0013682649301093384", "excess_cg": "0.00010828568289677348", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.12299532999007047"}, {"pair": "Fluoxetine+Trazodone", "drug_a": "Fluoxetine", "drug_b": "Trazodone", "drug_a_name": "Fluoxetine", "drug_b_name": "Trazodone", "drug_a_use": "Common antidepressant (Prozac)", "drug_b_use": "Common sleep & anxiety pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "-0.00014916662779670907", "kill_ci90_low": "-0.012473323682845063", "kill_ci90_high": "0.012174990427251644", "excess_wren": "0.001219758656638056", "gi_l2_norm": "1.68906289155886", "kill_score_cg": "-0.0012869863601129808", "best_single_kill_cg": "-0.0013682649301093384", "excess_cg": "8.127856999635757e-05", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.21563219514603105"}, {"pair": "Allopurinol+Fluconazole", "drug_a": "Allopurinol", "drug_b": "Fluconazole", "drug_a_name": "Allopurinol", "drug_b_name": "Fluconazole", "drug_a_use": "Common gout prevention pill", "drug_b_use": "Yeast infection pill", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "0.0001622024654373743", "kill_ci90_low": "-0.011346356705652089", "kill_ci90_high": "0.011670761636526838", "excess_wren": "-0.0006716802689016544", "gi_l2_norm": "1.8383312081451006", "kill_score_cg": "0.0012848320586878496", "best_single_kill_cg": "0.0008345430886644561", "excess_cg": "0.0004502889700233935", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.3221899708921063"}, {"pair": "Carvedilol+Ibuprofen", "drug_a": "Carvedilol", "drug_b": "Ibuprofen", "drug_a_name": "Carvedilol", "drug_b_name": "Ibuprofen", "drug_a_use": "Heart failure & blood pressure pill", "drug_b_use": "Over-the-counter pain reliever (Advil)", "bbb_a": "moderate", "bbb_b": "moderate", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "0.0007265456973554896", "kill_ci90_low": "-0.014305697800407453", "kill_ci90_high": "0.01575878919511843", "excess_wren": "-0.0004613835667633707", "gi_l2_norm": "1.3896728512568362", "kill_score_cg": "0.0007436665255227125", "best_single_kill_cg": "0.0011885896184442876", "excess_cg": "-0.0004449230929215751", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.3286134354669523"}, {"pair": "Fluvoxamine+Risperidone", "drug_a": "Fluvoxamine", "drug_b": "Risperidone", "drug_a_name": "Fluvoxamine", "drug_b_name": "Risperidone", "drug_a_use": "Antidepressant / OCD med", "drug_b_use": "Common psychiatric med", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0003197101263861483", "kill_ci90_low": "-0.016828055673710703", "kill_ci90_high": "0.017467475926483", "excess_wren": "0.0003430588165476642", "gi_l2_norm": "1.2322266870529757", "kill_score_cg": "-0.00031479461904382333", "best_single_kill_cg": "-2.2688335836088848e-05", "excess_cg": "-0.0002921062832077345", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.33349043607519013"}, {"pair": "Rasagiline+ValproicAcid", "drug_a": "Rasagiline", "drug_b": "ValproicAcid", "drug_a_name": "Rasagiline", "drug_b_name": "Valproic acid", "drug_a_use": "Parkinson's pill", "drug_b_use": "Common seizure & migraine pill (Depakote)", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0005555671446451881", "kill_ci90_low": "-0.014741922654194432", "kill_ci90_high": "0.01585305694348481", "excess_wren": "4.096249528958741e-05", "gi_l2_norm": "1.7391109117440984", "kill_score_cg": "-9.312817370907105e-05", "best_single_kill_cg": "0.0005152650036810276", "excess_cg": "-0.0006083931773900986", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.4350104872992671"}, {"pair": "Lamotrigine+Tamoxifen", "drug_a": "Lamotrigine", "drug_b": "Tamoxifen", "drug_a_name": "Lamotrigine", "drug_b_name": "Tamoxifen", "drug_a_use": "Seizure & mood stabilizer pill", "drug_b_use": "Hormone & PKC-inhibitor pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.00022584644350698985", "kill_ci90_low": "-0.011781124023010417", "kill_ci90_high": "0.012232816910024397", "excess_wren": "0.0006877541269087028", "gi_l2_norm": "1.7402176140804393", "kill_score_cg": "-0.0011724081031085612", "best_single_kill_cg": "-0.00046124732907628616", "excess_cg": "-0.0007111607740322751", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.6035250341759648"}, {"pair": "Diphenhydramine+Fluvoxamine", "drug_a": "Diphenhydramine", "drug_b": "Fluvoxamine", "drug_a_name": "Diphenhydramine", "drug_b_name": "Fluvoxamine", "drug_a_use": "Over-the-counter allergy/sleep pill (Benadryl)", "drug_b_use": "Antidepressant / OCD med", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.0004411498699946473", "kill_ci90_low": "-0.015378519343001665", "kill_ci90_high": "0.01626081908299096", "excess_wren": "0.0002838963002222145", "gi_l2_norm": "1.4824280835167563", "kill_score_cg": "-0.0010905314377547862", "best_single_kill_cg": "0.00015791392409785954", "excess_cg": "-0.0012484453618526459", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.9207556299704351"}, {"pair": "Imipramine+ValproicAcid", "drug_a": "Imipramine", "drug_b": "ValproicAcid", "drug_a_name": "Imipramine", "drug_b_name": "Valproic acid", "drug_a_use": "Antidepressant / bedwetting pill", "drug_b_use": "Common seizure & migraine pill (Depakote)", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "0.0012631399550965619", "kill_ci90_low": "-0.013556323951201422", "kill_ci90_high": "0.016082603861394547", "excess_wren": "-0.00036041084877398754", "gi_l2_norm": "1.693286616861471", "kill_score_cg": "-0.0004440688358348169", "best_single_kill_cg": "0.001624211158195976", "excess_cg": "-0.0020682799940307927", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.9247243230641977"}, {"pair": "Carvedilol+Fluconazole", "drug_a": "Carvedilol", "drug_b": "Fluconazole", "drug_a_name": "Carvedilol", "drug_b_name": "Fluconazole", "drug_a_use": "Heart failure & blood pressure pill", "drug_b_use": "Yeast infection pill", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "wren_top25", "kill_score_wren": "0.001296509991717493", "kill_ci90_low": "-0.010996115717509655", "kill_ci90_high": "0.01358913570094464", "excess_wren": "0.00010858072759863265", "gi_l2_norm": "1.6040832438280668", "kill_score_cg": "-0.0012267253502310875", "best_single_kill_cg": "0.0011885896184442876", "excess_cg": "-0.002415314968675375", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-0.9719234724938078"}, {"pair": "Donepezil+Fluconazole", "drug_a": "Donepezil", "drug_b": "Fluconazole", "drug_a_name": "Donepezil", "drug_b_name": "Fluconazole", "drug_a_use": "Alzheimer's memory pill (Aricept)", "drug_b_use": "Yeast infection pill", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "0.00017993164688835978", "kill_ci90_low": "-0.011330581335315741", "kill_ci90_high": "0.011690444629092462", "excess_wren": "-0.0006539510874506689", "gi_l2_norm": "1.9024300299458006", "kill_score_cg": "-0.00010369179314390451", "best_single_kill_cg": "0.0008345430886644561", "excess_cg": "-0.0009382348818083606", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-1.2950901166196602"}, {"pair": "Hydroxychloroquine+Metronidazole", "drug_a": "Hydroxychloroquine", "drug_b": "Metronidazole", "drug_a_name": "Hydroxychloroquine", "drug_b_name": "Metronidazole", "drug_a_use": "Arthritis & lupus pill (Plaquenil)", "drug_b_use": "Common antibiotic (Flagyl)", "bbb_a": "moderate", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "-0.000413424191882201", "kill_ci90_low": "-0.014156872295210888", "kill_ci90_high": "0.013330023911446484", "excess_wren": "-0.0005024530434812888", "gi_l2_norm": "1.5660880360488074", "kill_score_cg": "-0.00016948358631149567", "best_single_kill_cg": "8.968920592451514e-05", "excess_cg": "-0.0002591727922360108", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-1.3424496951700888"}, {"pair": "Celecoxib+Fenofibrate", "drug_a": "Celecoxib", "drug_b": "Fenofibrate", "drug_a_name": "Celecoxib", "drug_b_name": "Fenofibrate", "drug_a_use": "Arthritis pain pill (Celebrex)", "drug_b_use": "Triglyceride / cholesterol pill", "bbb_a": "high", "bbb_b": "moderate", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "-0.00027886383969460304", "kill_ci90_low": "-0.014089735183407769", "kill_ci90_high": "0.013532007504018563", "excess_wren": "-0.0007292023885243478", "gi_l2_norm": "1.4027940410567672", "kill_score_cg": "-0.00043603617862875897", "best_single_kill_cg": "0.0004509989031551715", "excess_cg": "-0.0008870350817839305", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-1.7411710849791582"}, {"pair": "Fluoxetine+Levetiracetam", "drug_a": "Fluoxetine", "drug_b": "Levetiracetam", "drug_a_name": "Fluoxetine", "drug_b_name": "Levetiracetam", "drug_a_use": "Common antidepressant (Prozac)", "drug_b_use": "Standard seizure prevention pill (Keppra)", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "-0.00016929434773044495", "kill_ci90_low": "-0.014955450324105144", "kill_ci90_high": "0.014616861628644253", "excess_wren": "0.0005600582591913563", "gi_l2_norm": "1.426190935210933", "kill_score_cg": "-0.003258615684171673", "best_single_kill_cg": "-0.0007286922525963748", "excess_cg": "-0.0025299234315752984", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-2.3477927207664546"}, {"pair": "Haloperidol+Sertraline", "drug_a": "Haloperidol", "drug_b": "Sertraline", "drug_a_name": "Haloperidol", "drug_b_name": "Sertraline", "drug_a_use": "Hospice anti-agitation & psychiatric med", "drug_b_use": "Common antidepressant (Zoloft)", "bbb_a": "high", "bbb_b": "high", "bbb_both_ok": "True", "group": "random_ctrl10", "kill_score_wren": "-0.00010218985614106769", "kill_ci90_low": "-0.014966501229460104", "kill_ci90_high": "0.014762121517177967", "excess_wren": "-0.002058735915799784", "gi_l2_norm": "1.5091466006171388", "kill_score_cg": "-0.0006788402936460141", "best_single_kill_cg": "0.0019572064139841434", "excess_cg": "-0.0026360467076301576", "tmz_benchmark_kill": "-0.000991997190430993", "dual_consensus_score": "-3.2999195245184008"}]};
+document.getElementById("proto-sha").textContent = DATA.protocol_sha256;
+
+const bioByPair = Object.fromEntries(DATA.bio_details.map(b => [b.pair, b]));
+const tip = document.getElementById("tip");
+function showTip(ev, html) {
+  tip.innerHTML = html;
+  tip.style.opacity = "1";
+  tip.style.left = (ev.clientX + 12) + "px";
+  tip.style.top = (ev.clientY + 12) + "px";
+}
+function hideTip() { tip.style.opacity = "0"; }
+
+// Render Top 5 cards
+const maxKill = Math.max(...DATA.top5.map(r => r.kill_score_cg), 0.0045);
+const cardsEl = document.getElementById("top5-cards");
+DATA.top5.forEach(r => {
+  const b = bioByPair[r.pair];
+  const downGenes = b.top_scoring_down_genes.filter(g => g.delta < -0.01).map(g => g.gene + " (" + g.delta.toFixed(3) + ")").slice(0, 3);
+  const upGenes = b.top_scoring_up_genes.filter(g => g.delta > 0.025).map(g => g.gene + " (+" + g.delta.toFixed(3) + ")").slice(0, 3);
+  const pct = Math.max(6, Math.min(100, (r.kill_score_cg / maxKill) * 100));
+  const tierNote = r.final_rank <= 2
+    ? '<span class="badge good">Multi-pathway hit</span>'
+    : (r.group === "random_ctrl10"
+        ? '<span class="badge note">From random ctrl arm (dual Excess &gt; 0)</span>'
+        : '<span class="badge">VIM invasion-led</span>');
+  const card = document.createElement("div");
+  card.className = "combo-card" + (r.final_rank <= 2 ? " top-tier" : "");
+  card.innerHTML = `
+    <div class="combo-head">
+      <div class="combo-title"><span class="rank-pill">#${r.final_rank}</span>${r.drug_a_name} + ${r.drug_b_name}</div>
+      <div class="badges">
+        <span class="badge good">BBB: ${r.bbb_a} + ${r.bbb_b}</span>
+        <span class="badge">0 PubMed GBM hits</span>
+        ${tierNote}
+      </div>
+    </div>
+    <div class="uses">${r.drug_a_use} + ${r.drug_b_use}</div>
+    <div class="bar-row">
+      <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
+      <div class="mono-nums">CG Kill: +${r.kill_score_cg.toFixed(5)} (Excess +${r.excess_cg.toFixed(5)}) | WREN: ${r.kill_score_wren >= 0 ? "+" : ""}${r.kill_score_wren.toFixed(5)} (+${r.excess_wren.toFixed(5)})</div>
+    </div>
+    <div class="bio-line">
+      <strong>Predicted tumor shifts:</strong> Down: ${downGenes.length ? downGenes.join(", ") : "VIM"} | Up stress/apoptosis: ${upGenes.length ? upGenes.join(", ") : "baseline stress lift"}
+    </div>
+  `;
+  cardsEl.appendChild(card);
+});
+
+// Render Scatter SVG
+(function() {
+  const svg = document.getElementById("scatter-svg");
+  const W = 460, H = 300, pad = {l: 58, r: 18, t: 18, b: 42};
+  const xs = DATA.verify_rows.map(r => Number(r.kill_score_wren));
+  const ys = DATA.verify_rows.map(r => Number(r.kill_score_cg));
+  const xMin = Math.min(...xs, -0.0012), xMax = Math.max(...xs, 0.0042);
+  const yMin = Math.min(...ys, -0.0015), yMax = Math.max(...ys, 0.0044);
+  const sx = x => pad.l + ((x - xMin) / (xMax - xMin)) * (W - pad.l - pad.r);
+  const sy = y => H - pad.b - ((y - yMin) / (yMax - yMin)) * (H - pad.t - pad.b);
+
+  let html = `<rect x="${pad.l}" y="${pad.t}" width="${W-pad.l-pad.r}" height="${H-pad.t-pad.b}" fill="#FAF8F4" stroke="#E5E1D8"/>`;
+  const yZero = sy(0), xZero = sx(0), yTmz = sy(-0.00099);
+  html += `<line x1="${pad.l}" y1="${yZero}" x2="${W-pad.r}" y2="${yZero}" stroke="#CBD5E1" stroke-dasharray="3,3"/>`;
+  html += `<line x1="${xZero}" y1="${pad.t}" x2="${xZero}" y2="${H-pad.b}" stroke="#CBD5E1" stroke-dasharray="3,3"/>`;
+  html += `<line x1="${pad.l}" y1="${yTmz}" x2="${W-pad.r}" y2="${yTmz}" stroke="#C2410C" stroke-dasharray="5,4"/>`;
+  html += `<text x="${W-pad.r-4}" y="${yTmz-4}" text-anchor="end" font-size="10" fill="#C2410C" font-family="monospace">Temozolomide (-0.00099)</text>`;
+  html += `<text x="${(pad.l+W-pad.r)/2}" y="${H-8}" text-anchor="middle" font-size="11" fill="#5F6368">WREN-v2.1 Predicted KillScore</text>`;
+  html += `<text x="14" y="${(pad.t+H-pad.b)/2}" text-anchor="middle" font-size="11" fill="#5F6368" transform="rotate(-90 14 ${(pad.t+H-pad.b)/2})">CellGemma Stage 3 KillScore</text>`;
+
+  DATA.verify_rows.forEach((r, idx) => {
+    const x = sx(Number(r.kill_score_wren)), y = sy(Number(r.kill_score_cg));
+    const isTop = r.group === "wren_top25";
+    const col = isTop ? "#0F766E" : "#64748B";
+    if (isTop) {
+      html += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="${col}" fill-opacity="0.85" stroke="#fff" stroke-width="1" data-idx="${idx}"/>`;
+    } else {
+      html += `<polygon points="${x.toFixed(1)},${(y-5).toFixed(1)} ${(x-5).toFixed(1)},${(y+4).toFixed(1)} ${(x+5).toFixed(1)},${(y+4).toFixed(1)}" fill="${col}" fill-opacity="0.85" stroke="#fff" stroke-width="1" data-idx="${idx}"/>`;
+    }
+  });
+  svg.innerHTML = html;
+  svg.querySelectorAll("[data-idx]").forEach(el => {
+    el.addEventListener("mousemove", ev => {
+      const r = DATA.verify_rows[Number(el.dataset.idx)];
+      showTip(ev, `<b>${r.drug_a_name} + ${r.drug_b_name}</b><br>Arm: ${r.group}<br>CG Kill: ${Number(r.kill_score_cg).toFixed(5)}<br>WREN Kill: ${Number(r.kill_score_wren).toFixed(5)}`);
+    });
+    el.addEventListener("mouseleave", hideTip);
+  });
+})();
+
+// Render Excess Comparison SVG
+(function() {
+  const svg = document.getElementById("excess-svg");
+  const W = 460, H = 300, pad = {l: 62, r: 24, t: 20, b: 42};
+  const exVals = DATA.verify_rows.map(r => Number(r.excess_cg));
+  const yMin = Math.min(...exVals, -0.0025), yMax = Math.max(...exVals, 0.0036);
+  const sy = y => H - pad.b - ((y - yMin) / (yMax - yMin)) * (H - pad.t - pad.b);
+
+  let html = `<rect x="${pad.l}" y="${pad.t}" width="${W-pad.l-pad.r}" height="${H-pad.t-pad.b}" fill="#FAF8F4" stroke="#E5E1D8"/>`;
+  const y0 = sy(0);
+  html += `<line x1="${pad.l}" y1="${y0}" x2="${W-pad.r}" y2="${y0}" stroke="#94A3B8" stroke-dasharray="4,3"/>`;
+  html += `<text x="${pad.l-6}" y="${y0+3}" text-anchor="end" font-size="10" fill="#5F6368" font-family="monospace">0.000</text>`;
+  html += `<text x="16" y="${(pad.t+H-pad.b)/2}" text-anchor="middle" font-size="11" fill="#5F6368" transform="rotate(-90 16 ${(pad.t+H-pad.b)/2})">CellGemma Excess Over Best Single Pill</text>`;
+
+  const groups = [
+    {key: "wren_top25", label: "WREN Top 25 (mean +0.00038)", cx: 165, col: "#0F766E", mean: DATA.oos_metrics.wren_top25_mean_cg_excess},
+    {key: "random_ctrl10", label: "Random Ctrl 10 (mean -0.00057)", cx: 340, col: "#64748B", mean: DATA.oos_metrics.random_ctrl10_mean_cg_excess},
+  ];
+  groups.forEach(g => {
+    const ym = sy(g.mean);
+    html += `<line x1="${g.cx-42}" y1="${ym}" x2="${g.cx+42}" y2="${ym}" stroke="${g.col}" stroke-width="3"/>`;
+    html += `<text x="${g.cx}" y="${H-16}" text-anchor="middle" font-size="11" fill="${g.col}" font-weight="600">${g.label}</text>`;
+  });
+
+  DATA.verify_rows.forEach((r, idx) => {
+    const gIdx = r.group === "wren_top25" ? 0 : 1;
+    const base = groups[gIdx].cx;
+    const jitter = ((idx * 19) % 41) - 20;
+    const x = base + jitter, y = sy(Number(r.excess_cg));
+    html += `<circle cx="${x}" cy="${y.toFixed(1)}" r="4.5" fill="${groups[gIdx].col}" fill-opacity="0.78" stroke="#fff" stroke-width="1" data-idx="${idx}"/>`;
+  });
+  svg.innerHTML = html;
+  svg.querySelectorAll("[data-idx]").forEach(el => {
+    el.addEventListener("mousemove", ev => {
+      const r = DATA.verify_rows[Number(el.dataset.idx)];
+      showTip(ev, `<b>${r.drug_a_name} + ${r.drug_b_name}</b><br>CG Excess: ${Number(r.excess_cg).toFixed(5)}<br>WREN Excess: ${Number(r.excess_wren).toFixed(5)}`);
+    });
+    el.addEventListener("mouseleave", hideTip);
+  });
+})();
+
+// Wet-lab table
+const wlBody = document.getElementById("wetlab-tbody");
+DATA.wetlab_results.forEach(r => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `
+    <td><strong>${r.line}</strong> (${r.train_rep} &rarr; ${r.test_rep})</td>
+    <td class="num">${r.n_pairs}</td>
+    <td class="num">${r.raw_add_rmse.toFixed(4)}</td>
+    <td class="num">${r.tram_only_rmse.toFixed(4)}</td>
+    <td class="num" style="color:var(--emerald);font-weight:700">${r.wren_rmse.toFixed(4)}</td>
+    <td class="num">${r.wren_cos.toFixed(4)}</td>
+    <td class="num" style="font-weight:600">${(r.wren_vs_raw_win_rate * 100).toFixed(1)}%</td>
+    <td class="num">${r.wren_vs_raw_wilcoxon_p.toExponential(2)}</td>
+  `;
+  wlBody.appendChild(tr);
+});
+
+// Interactive 35-pair table
+let sortCol = "dual_consensus_score", sortDesc = true;
+function renderVerifyTable() {
+  const q = document.getElementById("search-box").value.trim().toLowerCase();
+  const grp = document.getElementById("group-filter").value;
+  let rows = DATA.verify_rows.filter(r => {
+    if (grp !== "all" && r.group !== grp) return false;
+    if (q && !(r.drug_a_name + " " + r.drug_b_name).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  rows.sort((a, b) => {
+    const va = a[sortCol], vb = b[sortCol];
+    const na = Number(va), nb = Number(vb);
+    if (!Number.isNaN(na) && !Number.isNaN(nb)) return sortDesc ? nb - na : na - nb;
+    return sortDesc ? String(vb).localeCompare(String(va)) : String(va).localeCompare(String(vb));
+  });
+  const tbody = document.getElementById("verify-tbody");
+  tbody.innerHTML = rows.map(r => `
+    <tr>
+      <td><strong>${r.drug_a_name} + ${r.drug_b_name}</strong></td>
+      <td>${r.group === "wren_top25" ? "WREN Top 25" : "Random Ctrl 10"}</td>
+      <td class="num">${Number(r.kill_score_cg).toFixed(5)}</td>
+      <td class="num">${Number(r.excess_cg).toFixed(5)}</td>
+      <td class="num">${Number(r.kill_score_wren).toFixed(5)}</td>
+      <td class="num">${Number(r.excess_wren).toFixed(5)}</td>
+      <td class="num">${Number(r.dual_consensus_score).toFixed(3)}</td>
+    </tr>
+  `).join("");
+}
+document.getElementById("search-box").addEventListener("input", renderVerifyTable);
+document.getElementById("group-filter").addEventListener("change", renderVerifyTable);
+document.querySelectorAll("th[data-col]").forEach(th => {
+  th.addEventListener("click", () => {
+    const col = th.dataset.col;
+    if (sortCol === col) sortDesc = !sortDesc;
+    else { sortCol = col; sortDesc = true; }
+    renderVerifyTable();
+  });
+});
+renderVerifyTable();
+</script>
+</body>
+</html>
