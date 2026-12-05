@@ -12,6 +12,14 @@
 - **Independent `CellGemma` out-of-sample check (`35` unseen pairs):** `Pearson r = 0.479`, `Spearman rho = 0.490`. WREN's Top 25 significantly outperformed 10 random pairs on synergy over best single pill (**`Excess +0.00038` vs `-0.00057`**, Mann-Whitney **`p = 0.0326`**).
 - **Separate real wet-lab GBM drug benchmark (`GSE225775` / `sciPlex_4`):** On published single-cell lab drug-combo data across `T98G`, `U87MG`, and `A172` glioblastoma lines, `WREN-v2.1` beat naive `A + B` addition on **`433 / 434` (`99.8%`)** tested combos.
 
+## What Each Combo Is Predicted to Do (Plain English)
+
+- **#1 Doxycycline + Fluconazole** *(Antibiotic + Yeast infection pill)*: Turns on cancer self-destruct and stress alarms (`ATF3`, `GADD45B`, `TP53I3`) while dialing down the tumor's growth gas pedal (`EGFR`), cell-copying machinery (`MCM4`, `AURKA`), and spreading scaffolding (`VIM`).
+- **#2 Fluconazole + Imipramine** *(Yeast infection pill + Antidepressant)*: Produces the biggest drop in the tumor's growth receptor (`EGFR`) in our Top 5, lowers the survival shield (`XIAP`) and spreading markers (`VIM`, `CD44`), and triggers stress alarms (`GADD45B`, `ATF4`, `ATF3`, `SESN2`).
+- **#3 Diphenhydramine + Rasagiline** *(Allergy/sleep pill + Parkinson's pill)*: Mainly weakens the tumor's ability to crawl and spread into healthy brain tissue (`VIM`), with smaller dips in growth (`EGFR`) and survival shield (`XIAP`).
+- **#4 Buspirone + Mebendazole** *(Anti-anxiety pill + Pinworm pill)*: Mainly weakens tumor spreading scaffolding (`VIM`) with modest dips in growth (`EGFR`) and survival shield (`XIAP`). Entered verification from the 10-pair random control arm where both models still agreed it beat either single pill alone.
+- **#5 Risperidone + Tamoxifen** *(Psychiatric med + Hormone/PKC pill)*: Dials back tumor spreading scaffolding (`VIM`) and growth/survival signals (`EGFR`, `XIAP`) with a smaller overall effect.
+
 ## Final Dual-Consensus Top 5
 
 | Rank | Drug Combo | Everyday Uses | `CellGemma` Kill (Excess) | `WREN` Kill (Excess) | Brain Crossing (BBB) | PubMed GBM Hits |

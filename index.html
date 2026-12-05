@@ -78,8 +78,52 @@
     flex: 1; height: 12px; background: #EFECE4; border-radius: 999px; overflow: hidden; position: relative;
   }
   .bar-fill { height: 100%; background: var(--emerald); border-radius: 999px; }
-  .mono-nums { font-family: var(--mono); font-size: 13px; color: var(--ink); }
-  .bio-line { font-size: 14px; margin: 8px 0 0; color: #262626; }
+  .bar-meta { font-size: 13px; color: var(--muted); white-space: nowrap; font-weight: 500; }
+  .guide-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 28px;
+  }
+  .guide-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 15px 17px;
+  }
+  .guide-card h3 { margin: 0 0 6px; font-size: 15px; color: var(--emerald); }
+  .guide-card p { margin: 0; font-size: 13.5px; color: #374151; }
+  .sec-head-row {
+    display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap;
+    margin: 36px 0 8px;
+  }
+  .sec-head-row h2 { margin: 0; }
+  .toggle-btn {
+    padding: 7px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card);
+    color: var(--ink); font-size: 13px; font-weight: 600; cursor: pointer; font-family: var(--sans);
+  }
+  .toggle-btn:hover { border-color: var(--emerald); color: var(--emerald); }
+  .action-box {
+    background: #F4FAF8; border: 1px solid #CCFBF1; border-radius: 10px; padding: 12px 14px; margin: 10px 0 12px;
+  }
+  .action-kicker {
+    font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--emerald); margin-bottom: 4px;
+  }
+  .action-headline { font-size: 15px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+  .action-summary { font-size: 13.5px; color: #262626; margin: 0; }
+  .effect-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+  .effect-tag {
+    font-size: 12px; padding: 2px 9px; border-radius: 6px; background: #FFFFFF; border: 1px solid #B7E4DC; color: #115E59; font-weight: 500;
+  }
+  .teamwork-note { font-size: 13px; color: var(--muted); margin: 4px 0 0; }
+  .tech-details {
+    margin-top: 12px; border-top: 1px dashed var(--border); padding-top: 10px;
+  }
+  .tech-details summary {
+    cursor: pointer; font-size: 13px; font-weight: 600; color: var(--emerald); user-select: none;
+  }
+  .tech-body { margin-top: 8px; }
+  .mono-nums { font-family: var(--mono); font-size: 13px; color: var(--ink); margin-bottom: 6px; }
+  .bio-line { font-size: 13.5px; margin: 6px 0 0; color: #262626; }
+  .glossary { font-size: 12.5px; color: var(--muted); margin: 8px 0 0; }
+  .legend-line {
+    font-size: 13px; color: #374151; background: #FAF8F4; border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 12px; margin: 0 0 12px;
+  }
   .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-top: 12px; }
   .panel { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
   .panel h3 { margin: 0 0 4px; font-size: 16px; }
@@ -138,18 +182,38 @@
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="kpi-num">3,091</div><div class="kpi-lbl">Safety-eligible cheap generic pairs screened (from 80 off-patent drugs)</div></div>
-    <div class="kpi"><div class="kpi-num">62.2%</div><div class="kpi-lbl">Lower 2,500-gene error for WREN vs naive A + B addition in Stage 2 LOPO CV (3.70s CPU screen)</div></div>
-    <div class="kpi"><div class="kpi-num">p = 0.0326</div><div class="kpi-lbl">Synergy enrichment of WREN Top 25 vs 10 random pairs in fresh CellGemma runs (r = 0.479, rho = 0.490)</div></div>
-    <div class="kpi"><div class="kpi-num">99.8%</div><div class="kpi-lbl">WREN win rate vs A + B on real published wet-lab GBM drug screens (433 / 434 combos, sciPlex_4)</div></div>
+    <div class="kpi"><div class="kpi-num">3,091</div><div class="kpi-lbl">Cheap generic drug pairs screened (from 80 everyday off-patent pills)</div></div>
+    <div class="kpi"><div class="kpi-num">62.2%</div><div class="kpi-lbl">More accurate than simply adding Pill A + Pill B together (screened 3,063 pairs in 3.7 seconds)</div></div>
+    <div class="kpi"><div class="kpi-num">p = 0.0326</div><div class="kpi-lbl">WREN's top picks beat random drug pairs on teamwork bonus when re-tested in CellGemma</div></div>
+    <div class="kpi"><div class="kpi-num">99.8%</div><div class="kpi-lbl">Real lab check: WREN beat naive A + B addition on 433 of 434 real brain cancer drug tests (sciPlex_4)</div></div>
   </div>
 
-  <h2 id="top5">Final Top 5 Dual-Consensus Combos</h2>
-  <p class="sec-sub">Pre-registered consensus rules: both CellGemma and WREN predict positive synergy (Excess &gt; 0), both outperform standard chemo (Temozolomide = -0.00099), both drugs cross or moderately cross the blood-brain barrier, and all 5 have 0 prior PubMed papers together in glioma/glioblastoma. Pairs #1 and #2 show the strongest multi-pathway signal; #3, #4, and #5 are driven primarily by lowering mesenchymal invasion marker <code>VIM</code>.</p>
+  <h2>How to Read This Page (30-Second Guide)</h2>
+  <p class="sec-sub">In plain English: we searched for cheap, brain-crossing everyday pill pairs predicted to stress and slow down brain cancer cells that standard chemotherapy failed to stop.</p>
+  <div class="guide-grid">
+    <div class="guide-card">
+      <h3>1. What cancer cells were tested?</h3>
+      <p>Real patient-derived brain cancer cells (glioblastoma) that already survived standard chemo. As a sanity check, standard chemo (<strong>Temozolomide</strong>) scored <code>-0.00099</code> (did not work on these resistant cells).</p>
+    </div>
+    <div class="guide-card">
+      <h3>2. What do we look for in a good combo?</h3>
+      <p>We track 60 cancer genes across 3 jobs: turning <strong>OFF</strong> tumor growth, weakening <strong>spreading &amp; chemo armor</strong>, and turning <strong>ON</strong> cell stress / self-destruct alarms. A positive <strong>Teamwork Bonus</strong> means two pills together beat whichever single pill worked best alone.</p>
+    </div>
+    <div class="guide-card">
+      <h3>3. Can these pills reach the brain?</h3>
+      <p>The brain is protected by the blood-brain barrier. Every combo below uses cheap FDA-approved pills already known to cross (or moderately cross) into the brain, with <strong>0 prior PubMed papers</strong> testing the pair together in brain cancer.</p>
+    </div>
+  </div>
+
+  <div class="sec-head-row" id="top5">
+    <h2>Final Top 5 Dual-Consensus Combos</h2>
+    <button type="button" class="toggle-btn" id="toggle-tech">Show all technical scores</button>
+  </div>
+  <p class="sec-sub">All 5 combos beat standard chemo in both AI models, show a positive teamwork bonus over either pill alone, can reach the brain, and have 0 prior brain-cancer studies together. #1 and #2 hit multiple cancer pathways; #3, #4, and #5 mainly weaken tumor spreading. Click <strong>Show raw model scores &amp; exact gene shifts</strong> inside any card for the full scientific numbers.</p>
   <div class="cards" id="top5-cards"></div>
 
   <h2 id="validation">Independent Stage 3 Verification (35 Unseen Pairs)</h2>
-  <p class="sec-sub">Stage 3 tested WREN's Top 25 candidates alongside 10 randomly sampled control pairs inside independent CellGemma native 2-drug simulations.</p>
+  <p class="sec-sub">To make sure WREN wasn't guessing randomly, we took WREN's Top 25 candidates plus 10 random drug pairs and tested all 35 blind inside fresh CellGemma simulations.</p>
   <div class="grid-2">
     <div class="panel">
       <h3>WREN Prediction vs Independent CellGemma KillScore</h3>
@@ -164,7 +228,7 @@
   </div>
 
   <h2 id="wetlab">Separate Real Wet-Lab Proof on Human Brain Cancer Drugs (sciPlex_4 / GSE225775)</h2>
-  <p class="sec-sub">To test WREN directly on real lab drug measurements (not AI simulations), we benchmarked frozen WREN-v2.1 across biological replicates in all 3 human glioblastoma cell lines in <code>sciPlex_4</code> (22 drugs paired with Trametinib, Leave-One-Drug-Out across all 4 doses on top 500 training genes). Caveat: every pair in sciPlex_4 shares one common anchor drug (Trametinib).</p>
+  <p class="sec-sub">Before trusting WREN on computer simulations, we also tested it on real petri-dish brain cancer drug data (<code>sciPlex_4</code>, 3 glioblastoma cell lines, 22 drugs paired with Trametinib across 4 doses). <strong>RMSE</strong> measures prediction error (<strong>lower error is better</strong>). Caveat: every pair in <code>sciPlex_4</code> shares one anchor drug (Trametinib).</p>
   <div class="table-wrap">
     <table>
       <thead>
@@ -184,6 +248,7 @@
   </div>
 
   <h2 id="table">All 35 Independently Verified Drug Pairs</h2>
+  <p class="legend-line"><strong>How to read this table:</strong> Higher <code>KillScore</code> = stronger predicted cancer-fighting shift (standard chemo scored <code>-0.00099</code>). Positive <code>Excess</code> = the two pills together beat whichever single pill worked best alone.</p>
   <div class="table-controls">
     <input type="search" id="search-box" placeholder="Filter by drug name..." />
     <select id="group-filter">
@@ -252,40 +317,93 @@ function showTip(ev, html) {
 }
 function hideTip() { tip.style.opacity = "0"; }
 
+const PLAIN_BIO = {
+  "Doxycycline+Fluconazole": {
+    tier: "Strongest all-around hit",
+    headline: "Turns on cancer self-destruct alarms while slowing growth and spreading.",
+    summary: "Together, this antibiotic and yeast-infection pill strongly flip on cell-stress and self-destruct switches (ATF3, GADD45B, TP53I3) while dialing down the tumor's growth gas pedal (EGFR), cell-copying machinery (MCM4, AURKA), and spreading scaffolding (VIM).",
+    tags: ["Turns ON self-destruct & stress alarms", "Slows growth & cell copying", "Weakens spreading into brain"]
+  },
+  "Fluconazole+Imipramine": {
+    tier: "Strong multi-pathway hit",
+    headline: "Cuts the tumor's main growth signal, lowers its survival shield, and triggers stress alarms.",
+    summary: "This pair produced the biggest drop in the brain-tumor growth receptor (EGFR) in our Top 5, chipped away at the cancer's anti-death shield (XIAP) and spreading markers (VIM, CD44), and switched on stress and growth-brake signals (GADD45B, ATF4, ATF3, SESN2).",
+    tags: ["Biggest drop in growth gas pedal", "Turns ON stress & growth brakes", "Lowers survival shield & spreading"]
+  },
+  "Diphenhydramine+Rasagiline": {
+    tier: "Invasion-focused hit",
+    headline: "Mainly weakens the tumor's ability to crawl and spread into healthy brain tissue.",
+    summary: "Unlike #1 and #2, this allergy + Parkinson's pair only mildly nudges self-destruct alarms. Its main predicted effect is sharply lowering the spreading and chemo-resistance scaffolding protein (VIM), with smaller dips in the growth receptor (EGFR) and survival shield (XIAP).",
+    tags: ["Strongly weakens spreading/invasion", "Mild drop in growth & survival shield"]
+  },
+  "Buspirone+Mebendazole": {
+    tier: "Invasion-focused (via control arm)",
+    headline: "Mainly weakens tumor spreading scaffolding rather than strongly firing self-destruct alarms.",
+    summary: "This anxiety + pinworm pill pair mainly drops the invasion and chemo-resistance marker (VIM) with modest dips in growth (EGFR) and survival shield (XIAP). Honest note: it entered verification from our 10-pair random control arm, where both models still agreed it beat either single pill alone.",
+    tags: ["Strongly weakens spreading/invasion", "Modest growth & survival-shield dip"]
+  },
+  "Risperidone+Tamoxifen": {
+    tier: "Invasion-focused hit",
+    headline: "Dials back tumor spreading and growth signals with a smaller overall effect.",
+    summary: "Similar to #3 and #4, this pair mainly lowers the tumor's invasion scaffolding (VIM), alongside modest dips in the growth receptor (EGFR) and survival shield (XIAP) and a slight bump in stress alarms (ATF3, GADD45B).",
+    tags: ["Weakens spreading/invasion", "Mild growth & stress shift"]
+  }
+};
+
 // Render Top 5 cards
 const maxKill = Math.max(...DATA.top5.map(r => r.kill_score_cg), 0.0045);
 const cardsEl = document.getElementById("top5-cards");
 DATA.top5.forEach(r => {
   const b = bioByPair[r.pair];
+  const plain = PLAIN_BIO[r.pair] || {tier: "Dual-consensus hit", headline: "Predicted positive anti-tumor shift.", summary: "", tags: []};
   const downGenes = b.top_scoring_down_genes.filter(g => g.delta < -0.01).map(g => g.gene + " (" + g.delta.toFixed(3) + ")").slice(0, 3);
   const upGenes = b.top_scoring_up_genes.filter(g => g.delta > 0.025).map(g => g.gene + " (+" + g.delta.toFixed(3) + ")").slice(0, 3);
   const pct = Math.max(6, Math.min(100, (r.kill_score_cg / maxKill) * 100));
-  const tierNote = r.final_rank <= 2
-    ? '<span class="badge good">Multi-pathway hit</span>'
-    : (r.group === "random_ctrl10"
-        ? '<span class="badge note">From random ctrl arm (dual Excess &gt; 0)</span>'
-        : '<span class="badge">VIM invasion-led</span>');
+  const tierBadgeClass = r.final_rank <= 2 ? "badge good" : (r.group === "random_ctrl10" ? "badge note" : "badge");
+  const tagsHtml = plain.tags.map(t => `<span class="effect-tag">${t}</span>`).join("");
   const card = document.createElement("div");
   card.className = "combo-card" + (r.final_rank <= 2 ? " top-tier" : "");
   card.innerHTML = `
     <div class="combo-head">
       <div class="combo-title"><span class="rank-pill">#${r.final_rank}</span>${r.drug_a_name} + ${r.drug_b_name}</div>
       <div class="badges">
-        <span class="badge good">BBB: ${r.bbb_a} + ${r.bbb_b}</span>
-        <span class="badge">0 PubMed GBM hits</span>
-        ${tierNote}
+        <span class="badge good">Reaches brain: Yes (${r.bbb_a} + ${r.bbb_b})</span>
+        <span class="badge">Never tested together (0 PubMed)</span>
+        <span class="${tierBadgeClass}">${plain.tier}</span>
       </div>
     </div>
     <div class="uses">${r.drug_a_use} + ${r.drug_b_use}</div>
+    <div class="action-box">
+      <div class="action-kicker">What the combined pills are predicted to do</div>
+      <div class="action-headline">${plain.headline}</div>
+      <p class="action-summary">${plain.summary}</p>
+      <div class="effect-tags">${tagsHtml}</div>
+    </div>
     <div class="bar-row">
       <div class="bar-track"><div class="bar-fill" style="width:${pct.toFixed(1)}%"></div></div>
-      <div class="mono-nums">CG Kill: +${r.kill_score_cg.toFixed(5)} (Excess +${r.excess_cg.toFixed(5)}) | WREN: ${r.kill_score_wren >= 0 ? "+" : ""}${r.kill_score_wren.toFixed(5)} (+${r.excess_wren.toFixed(5)})</div>
+      <div class="bar-meta">Predicted strength: #${r.final_rank} of 5 (beats failed standard chemo)</div>
     </div>
-    <div class="bio-line">
-      <strong>Predicted tumor shifts:</strong> Down: ${downGenes.length ? downGenes.join(", ") : "VIM"} | Up stress/apoptosis: ${upGenes.length ? upGenes.join(", ") : "baseline stress lift"}
-    </div>
+    <div class="teamwork-note">Teamwork bonus over best single pill: positive in both AI models</div>
+    <details class="tech-details">
+      <summary>Show raw model scores &amp; exact gene shifts</summary>
+      <div class="tech-body">
+        <div class="mono-nums">CG Kill: +${r.kill_score_cg.toFixed(5)} (Excess +${r.excess_cg.toFixed(5)}) | WREN: ${r.kill_score_wren >= 0 ? "+" : ""}${r.kill_score_wren.toFixed(5)} (+${r.excess_wren.toFixed(5)})</div>
+        <div class="bio-line">
+          <strong>Exact top gene shifts:</strong> Down: ${downGenes.length ? downGenes.join(", ") : "VIM"} | Up stress/apoptosis: ${upGenes.length ? upGenes.join(", ") : "baseline stress lift"}
+        </div>
+        <div class="glossary"><strong>Mini gene glossary:</strong> VIM = spreading/invasion, EGFR = growth gas pedal, MCM4/AURKA = cell copying, XIAP = survival shield, ATF3/ATF4/GADD45B/TP53I3/SESN2 = stress &amp; self-destruct alarms.</div>
+      </div>
+    </details>
   `;
   cardsEl.appendChild(card);
+});
+
+const toggleBtn = document.getElementById("toggle-tech");
+let allOpen = false;
+toggleBtn.addEventListener("click", () => {
+  allOpen = !allOpen;
+  document.querySelectorAll(".tech-details").forEach(d => { d.open = allOpen; });
+  toggleBtn.textContent = allOpen ? "Hide all technical details" : "Show all technical scores";
 });
 
 // Render Scatter SVG
